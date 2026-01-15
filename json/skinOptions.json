@@ -1,0 +1,47 @@
+{
+  "Natural Skin Tones": {
+    "Fair": {
+      "Cool": ["Porcelain", "Alabaster", "Ivory", "Rose Beige"],
+      "Warm": ["Cream", "Peach", "Golden Fair", "Sand"]
+    },
+    "Medium": {
+      "Olive": ["Light Olive", "Medium Olive", "Dark Olive", "Golden Olive"],
+      "Tan": ["Honey", "Bronze", "Caramel", "Sun-Kissed", "Wheat"]
+    },
+    "Dark": {
+      "Rich": ["Mocha", "Cocoa", "Mahogany", "Chestnut"],
+      "Deep": ["Ebony", "Obsidian", "Espresso", "Midnight Blue-Black"]
+    }
+  },
+  "Fantasy & Unnatural": {
+    "Colors": {
+      "Cool": ["Pale Blue", "Deep Navy", "Mint Green", "Emerald Green", "Purple", "Lavender"],
+      "Warm": ["Crimson Red", "Orange", "Sunset Gold", "Pink"],
+      "Monochrome": ["Pure White", "Ash Grey", "Charcoal", "Pitch Black"]
+    },
+    "Metallic & Material": {
+      "Metal": ["Gold", "Silver", "Copper", "Chrome", "Rusty Iron", "Brass"],
+      "Stone": ["Marble", "Granite", "Obsidian", "Jade", "Sandstone"],
+      "Elemental": ["Magma (Glowing)", "Ice (Translucent)", "Bark/Wood", "Crystal"]
+    }
+  },
+  "Markings & Modifications": {
+    "Tan Lines": {
+      "Swimwear": ["Bikini Tan Lines", "One-Piece Tan Lines", "Speedo Tan Lines"],
+      "Clothing": ["T-Shirt Tan Lines", "Sock Tan Lines", "Shorts Tan Lines"],
+      "Accessories": ["Watch Tan Line", "Bracelet Tan Line", "Anklet Tan Line", "Necklace Tan Line"]
+    },
+    "Tattoos": {
+      "Style": ["Tribal Markings", "Yakuza Full Body Suit", "Traditional Sailor", "Geometric Lines", "Cybernetic Circuitry", "Henna Patterns"],
+      "Location": ["Face Tattoos", "Sleeve Tattoos", "Back Piece", "Chest Piece"]
+    },
+    "Blemishes & Scars": {
+      "Natural": ["Freckles (Light)", "Freckles (Heavy)", "Vitiligo", "Birthmarks", "Moles/Beauty Marks", "Sunburn"],
+      "Trauma": ["Battle Scars", "Surgical Scars", "Burn Scars", "Claw Marks", "Bruising"]
+    },
+    "Paint & Makeup": {
+      "War Paint": ["Viking Blue Woad", "Native American Patterns", "Camouflage Stripes", "Skull Face Paint"],
+      "Artistic": ["Gold Leaf", "Body Glitter", "Oil Slick", "UV Glowing Paint"]
+    }
+  }
+}

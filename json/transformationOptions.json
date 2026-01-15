@@ -1,0 +1,250 @@
+{
+  "JEWELRY_STYLES": [
+    "Tribal/Bone", "Ethnic/Beaded", "Bronze Age", "Egyptian Gold", "Roman/Greek", 
+    "Viking/Norse", "Medieval/Gothic", "Renaissance", "Victorian/Cameo", 
+    "Art Deco", "Vintage/Antique", "Bohemian", "Classic Gold", "Luxury Diamond", 
+    "Pearl Strand", "Minimalist", "Modern Silver", "Neon/Plastic", "Cyberpunk/LED"
+  ],
+  "PROP_STYLES": [
+    "Books/Scrolls", "Chains/Bonds", "Digital Holograms", "Flowers/Nature", "Food/Drink", 
+    "Industrial Tools", "Lantern/Light", "Magical Artifacts", "Musical Instruments", 
+    "Shield", "Sports Equipment", "Staff/Wand", "Tech Gadgets", "Weapons (Sword/Gun)"
+  ],
+  "DIRT_TYPES": [
+    "Dry Dust", "Fake Blood (Artistic)", "Food Stains", "Gold Dust / Glitter", "Grease / Oil", 
+    "Green Slime", "Mud / Clay", "Paint Splatter", "Rust / Grime", "Soot / Ash", 
+    "Swamp Muck", "Water / Sweat"
+  ],
+  "SKIN_MARKING_STYLES": [
+    "Tan Lines (Swimwear/Underwear)", 
+    "Tan Lines (T-Shirt/Shorts)", 
+    "Tan Lines (Watch/Jewelry)",
+    "Freckles (Light)",
+    "Freckles (Heavy)",
+    "Birthmarks / Moles",
+    "Vitiligo",
+    "Scars (Battle/Action)",
+    "Scars (Surgical)",
+    "Scars (Old/Faded)",
+    "Tattoos (Tribal)",
+    "Tattoos (Blackwork)",
+    "Tattoos (Traditional Color)",
+    "Tattoos (Cybernetic/Circuitry)",
+    "Body Paint (War)",
+    "Body Paint (Artistic)",
+    "Sunburn / Redness",
+    "Bruises / Blemishes",
+    "Gold / Metallic Flakes"
+  ],
+  "SETTINGS_CATEGORIES": {
+    "Modern Metropolis": {
+        "Downtown": { "Streets": ["Skyscraper Rooftop", "Bustling Street Corner", "Times Square Style"], "Transport": ["Subway Platform", "Bus Stop"] },
+        "Corporate": { "Office": ["Executive Boardroom", "Modern Office Cubicle", "Luxury Hotel Lobby"] }
+    },
+    "Suburban Bliss": {
+        "Residential": { "Outdoor": ["Quiet Cul-de-sac", "Backyard Garden"], "Indoor": ["Living Room Comfort", "Front Porch"] },
+        "Leisure": { "Public": ["Public Park", "Local Library", "Shopping Mall Atrium"] }
+    },
+    "Cyberpunk Dystopia": {
+        "High-Tech": { "Enclave": ["Neon Alleyway", "Hacker Den", "Cyber-Clinic", "Corporate Megastructure"] },
+        "Low-Life": { "Slums": ["Rainy Slums", "Night Market", "Underground Club"] }
+    },
+    "Medieval Fantasy": {
+        "Kingdom": { "Palace": ["Castle Throne Room", "Royal Gardens", "Knight's Armory", "Stone Cathedral"] },
+        "Rural": { "Hamlet": ["Bustling Market Square", "Rustic Tavern", "Blacksmith Forge"] }
+    },
+    "Grimdark Cursed": {
+        "Macabre": { "Grave": ["Bone-Strewn Battlefield", "Gothic Cemetery", "Haunted Mansion"], "Torture": ["Dungeon Cells"] }
+    },
+    "Ancient World": {
+        "Egypt": { "Sand": ["Giza Pyramids", "Inside Pharaoh's Tomb", "Sphinx Base"] },
+        "Rome": { "Coliseum": ["Colosseum Arena", "Parthenon Columns", "Roman Senate"] }
+    },
+    "Industrial Era": {
+        "Victorian": { "City": ["Steampunk Factory", "Cobblestone Gaslight Street", "Steam Engine Room"] }
+    },
+    "Space Frontier": {
+        "Interstellar": { "Ship": ["Starship Bridge", "Zero-G Habitat", "Alien Space Station", "Hangar Bay"] },
+        "Planetary": { "Mars": ["Red Mars Colony", "Moon Landing Site"] }
+    },
+    "Desert World": {
+        "Arid": { "Wasteland": ["Endless Sand Dunes", "Rocky Mesa", "Hidden Oasis"] }
+    },
+    "Maritime": {
+        "Naval": { "Pirate": ["Pirate Ship Deck", "Captain's Cabin", "Stormy Ocean Waves", "Deserted Island"] },
+        "Port": { "Harbor": ["Tortuga Style Harbor", "Lighthouse Interior"] }
+    },
+    "Tropical": {
+        "Paradise": { "Coast": ["White Sand Beach", "Bungalow over Water", "Jungle Grotto"] }
+    },
+    "Arctic": {
+        "Polar": { "Ice": ["Snowy Research Station", "Ice Cave", "Glacier Ridge"] }
+    },
+    "Underwater": {
+        "Deep Sea": { "Dome": ["Coral Reef View", "Hydrothermal Vent", "Sunken Atlantis Ruins"] }
+    },
+    "Sky World": {
+        "Aerial": { "Cloud": ["Cloud Palace", "Airship Deck", "Floating Earth Mote"] }
+    },
+    "Apocalyptic": {
+        "Ruined": { "City": ["Overgrown City Ruin", "Nuclear Fallout Zone", "Rusted Junk Fort"] }
+    },
+    "Enchanted": {
+        "Sylvan": { "Forest": ["Fairy Ring Clearing", "Glowing Mushroom Forest", "Dryad's Ancient Tree"] }
+    },
+    "Infernal": {
+        "Underworld": { "Abyss": ["River Styx Bank", "Fiery Pit of Tartarus", "Demon Lord's Citadel"] }
+    },
+    "Celestial": {
+        "Divine": { "Heaven": ["Golden Cloud Gates", "Hall of Heroes", "Radiant Light Temple"] }
+    },
+    "Surreal": {
+        "Abstract": { "Mind": ["Geometric Floating Shapes", "Infinite Mirrors", "Surreal Liquid Sky"] }
+    },
+    "Agricultural": {
+        "Rural": { "Farmland": ["Wheat Field", "Vineyard", "Rice Paddies"] }
+    }
+  },
+  "CAMERA_POSITIONS": [
+    "Back View", "Bird's Eye View", "Close Up", "Dutch Angle", "Full Body", "High Angle", "Knees Up", 
+    "Low Angle", "Over the Shoulder", "Portrait (Head & Shoulders)", "Side Profile (Left)", 
+    "Side Profile (Right)", "Waist Up", "Wide Angle", "Worm's Eye View"
+  ],
+  "BODY_SURFACE_OPTIONS": [
+    "Bandaged", "Body Paint (Black)", "Body Paint (Blue)", "Body Paint (Gold)", "Body Paint (Red)", 
+    "Body Paint (Silver)", "Body Paint (Tribal)", "Body Paint (White)", "Clean Skin", "Covered in Ash", 
+    "Covered in Blood (Fake/Artistic)", "Covered in Dirt", "Covered in Dust", "Covered in Glitter", 
+    "Covered in Mud", "Covered in Oil", "Covered in Slime", "Covered in Soot", "Cybernetic / Robotic", 
+    "Fur / Hairy", "Jewelry / Adorned", "Petrified / Stone", "Plastic / Mannequin", "Scaly", "Scarred", 
+    "Tattooed (Blackwork)", "Tattooed (Colorful)", "Tattooed (Tribal)", "Wet / Sweaty", "Wet / Water Drops"
+  ],
+  "BODY_PART_OPTIONS": {
+    "head": ["Bandana", "Bare", "Crown", "Cybernetic Implants", "Glasses", "Hat", "Helmet", "Hood", "Mask", "Tattooed Face"],
+    "feet": ["Anklets (Barefoot)", "Barefoot", "Boots", "Cybernetic", "Dress Shoes", "Heels", "Sandals", "Sneakers", "Socks"]
+  },
+  "STYLE_OPTIONS": [
+    "3D Render", "Anime", "Comic Book", "Diagram", "Digital Art", "Drawing", "Laser engraving", "Line Art", "Oil Painting", 
+    "Other", "Painting", "Photo", "Sketch", "Watercolor"
+  ],
+  "ASPECT_RATIOS": [
+    "1:1 (Square)", "3:4 (Portrait)", "4:3 (Standard)", "9:16 (Story)", "16:9 (Widescreen)", "21:9 (Cinematic)", "Original"
+  ],
+  "TIME_OPTIONS": [
+    "Afternoon", "Blue Hour", "Dawn / Sunrise", "Evening", "Golden Hour", "Midnight", "Morning", "Noon", "Sunset / Dusk", "Twilight"
+  ],
+  "WEATHER_OPTIONS": [
+    "Clear", "Cloudy", "Foggy / Misty", "Hail", "Overcast", "Rain (Heavy)", "Rain (Light)", "Snow (Blizzard)", "Snow (Light)", "Stormy / Thunderstorm", "Windy"
+  ],
+  "MOOD_OPTIONS": [
+    "Angry / Aggressive", "Calm / Peaceful", "Dark / Gritty", "Dreamy / Surreal", "Eerie / Creepy", "Energetic / Dynamic", "Happy / Cheerful", "Hopeful", "Mysterious", "Romantic", "Sad / Melancholic", "Tense / Suspenseful"
+  ],
+  "GENDER_OPTIONS": [
+    "Agender", "Androgynous", "Female", "Genderfluid", "Male", "Non-binary", "Robot/Genderless", "Transgender"
+  ],
+  "ANIMALS_CATEGORIES": {
+    "Carnivores": {
+      "Felines": ["Lion", "Tiger", "Leopard", "Panther", "Jaguar", "Sabretooth Tiger", "Cheetah", "Cougar"],
+      "Canines": ["Wolf", "Fox", "Coyote", "Jackal", "Husky", "Wild Dog"],
+      "Others": ["Polar Bear", "Grizzly Bear", "Hyena", "Shark (Great White)", "Killer Whale"]
+    },
+    "Herbivores": {
+      "Large": ["Elephant", "Mammoth", "Rhino", "Hippo", "Giraffe", "Brachiosaurus"],
+      "Ungulates": ["Horse", "Zebra", "Deer", "Moose", "Cow", "Bison", "Unicorn (Horse-like)"],
+      "Small": ["Rabbit", "Beaver", "Squirrel", "Capybara"]
+    },
+    "Omnivores": {
+      "General": ["Pig", "Boar", "Raccoon", "Badger", "Chimpanzee", "Gorilla"]
+    },
+    "Birds": {
+      "Raptors": ["Eagle", "Hawk", "Falcon", "Owl"],
+      "Exotic": ["Parrot", "Flamingo", "Peacock", "Toucan"],
+      "Flightless": ["Penguin", "Ostrich", "Cassowary"],
+      "Mythical": ["Phoenix", "Griffin", "Roc"]
+    },
+    "Reptiles & Dinosaurs": {
+      "Dinosaurs": ["T-Rex", "Raptor", "Triceratops", "Stegosaurus", "Pterodactyl", "Spinosaurus"],
+      "Modern": ["Crocodile", "Komodo Dragon", "Python", "Cobra", "Turtle"],
+      "Mythical": ["Dragon (Western)", "Dragon (Eastern)", "Wyvern", "Hydra", "Basilisk"]
+    },
+    "Mythical & Fantastic": {
+      "Equine": ["Unicorn", "Pegasus", "Nightmare"],
+      "Hybrids": ["Manticore", "Chimera", "Cerberus", "Sphinx"],
+      "Aquatic": ["Kraken", "Leviathan", "Sea Serpent"]
+    }
+  },
+  "OBJECTS_CATEGORIES": {
+    "Vehicles": {
+      "Land": ["Sports Car", "Muscle Car", "SUV", "Truck", "Tank", "Motorcycle", "Bicycle", "Bus", "F1 Car"],
+      "Air": ["Fighter Jet", "Airliner", "Helicopter", "Biplane", "Drone", "Airship / Zeppelin"],
+      "Sea": ["Yacht", "Speedboat", "Sailboat", "Cruise Ship", "Submarine", "Aircraft Carrier"],
+      "Sci-Fi": ["Spaceship", "UFO", "Hovercar", "Mech Walker"]
+    },
+    "Weapons": {
+      "Melee": ["Katana", "Longsword", "Greatsword", "Battle Axe", "Warhammer", "Spear", "Dagger", "Lightsaber"],
+      "Ranged": ["Pistol", "Revolver", "Assault Rifle", "Sniper Rifle", "Shotgun", "Sci-Fi Blaster", "Bow & Arrow", "Crossbow"],
+      "Heavy": ["Rocket Launcher", "Minigun", "Flamethrower", "Cannon"]
+    },
+    "Furniture & Interior": {
+      "Seating": ["Office Chair", "Gaming Chair", "Wingback Chair", "Sofa", "Throne", "Bar Stool"],
+      "Tables": ["Dining Table", "Coffee Table", "Desk", "Workbench"],
+      "Storage": ["Bookshelf", "Wardrobe", "Chest", "Cabinet"],
+      "Decor": ["Lamp", "Chandelier", "Rug", "Mirror", "Painting"]
+    },
+    "Tech & Gadgets": {
+      "Computing": ["Gaming PC", "Laptop", "Server Rack", "Holographic Terminal"],
+      "Robotics": ["Industrial Robot Arm", "Service Droid", "Cybernetic Eye"],
+      "Everyday": ["Smartphone", "Camera", "Headphones", "Watch"]
+    },
+    "Miscellaneous": {
+      "Statues": ["Marble Statue", "Bronze Statue", "Mannequin", "Gargoyle"],
+      "Toys": ["Action Figure", "Doll", "Teddy Bear", "Lego Structure"],
+      "Food": ["Burger", "Pizza", "Cake", "Fruit Basket", "Fancy Dinner"]
+    }
+  },
+  "HAIR_STYLES_NESTED": {
+    "Short": ["Bald", "Buzz Cut", "Crew Cut", "Pixie Cut", "Short Back and Sides", "Fade", "Caesar Cut"],
+    "Medium": ["Bob Cut", "Shag", "Mullet", "Layered", "Curtains"],
+    "Long": ["Straight Long", "Wavy Long", "Curly Long", "Layered Long"],
+    "Updo/Tied": ["Ponytail (High)", "Ponytail (Low)", "Bun (Messy)", "Bun (Tight)", "Top Knot", "Twin Tails", "Updo (Elegant)"],
+    "Braids/Locs": ["Cornrows", "Dreadlocks", "Box Braids", "French Braid", "Braided Ponytail"],
+    "Unique": ["Afro", "Mohawk", "Faux Hawk", "Spiky", "Slicked Back", "Beehive", "Undercut"]
+  },
+  "HAIR_COLORS_NESTED": {
+    "Black": ["Jet Black", "Soft Black", "Blue-Black"],
+    "Brown": ["Dark Brown", "Chocolate", "Chestnut", "Light Brown", "Ash Brown"],
+    "Blonde": ["Platinum", "Ash Blonde", "Golden Blonde", "Dirty Blonde", "Strawberry Blonde"],
+    "Red/Ginger": ["Bright Red", "Ginger", "Auburn", "Burgundy", "Copper"],
+    "Grey/White": ["Silver", "Grey", "White", "Salt and Pepper"],
+    "Unnatural": ["Electric Blue", "Midnight Blue", "Emerald Green", "Lime Green", "Hot Pink", "Pastel Pink", "Purple", "Lavender", "Teal", "Orange", "Yellow"],
+    "Multi": ["Ombre", "Rainbow", "Highlights", "Two-Tone", "Rooted"]
+  },
+  "SKIN_COLORS": [
+    "Albino", "Beige", "Black (Dark)", "Blue (Light / Avatar)", "Blue (Navy)", "Bronze", "Brown (Dark)", 
+    "Brown (Light)", "Brown (Medium)", "Copper", "Ebony", "Fair / Pale", "Gold (Metallic)", "Green (Alien)", 
+    "Green (Olive)", "Grey / Gray", "Ivory", "Orange", "Pinkish", "Porcelain", "Purple", "Red (Demon/Alien)", 
+    "Silver (Metallic)", "Tan", "Tan Lines", "Transparent / Ghostly", "Vitiligo", "White (Chalk)"
+  ],
+  "EYE_COLORS_NESTED": {
+    "Blue": ["Ice Blue", "Deep Blue", "Baby Blue", "Steel Blue"],
+    "Brown": ["Light Brown", "Dark Brown", "Hazel", "Amber", "Honey"],
+    "Green": ["Emerald", "Forest Green", "Olive", "Sea Green"],
+    "Grey": ["Silver", "Charcoal", "Cloudy Grey"],
+    "Unnatural": ["Red", "Pink", "Purple", "Violet", "Yellow", "Orange", "Gold", "White (Blind)", "Black (Solid)"],
+    "Heterochromia": ["Blue & Brown", "Green & Blue", "Left: Blue, Right: Green", "Left: Green, Right: Blue", "Red & Black"]
+  },
+  "RESTRAINT_OPTIONS": [
+    "Ball and Chain", "Barbed Wire Bindings", "Belts (Leather)", "Cable Ties", "Chains (Heavy Iron)", 
+    "Chains (Light Steel)", "Chains (Rusty)", "Collar (Jeweled)", "Collar (Leather)", "Collar (Metal)", 
+    "Cuffs (Fur Lined)", "Cuffs (Leather)", "Cuffs (Metal)", "Digital/Holographic Restraints", "Duct Tape", 
+    "Energy Beam Shackles", "Gag (Silk Scarf)", "Handcuffs (Police)", "Harness (Leather)", "Manacles (Medieval)", 
+    "Pillory / Stocks", "Ribbons (Silk)", "Rope (Hemp)", "Rope (Shibari Style)", "Shackles (Ankle)", 
+    "Shackles (Wrist)", "Spider Webbing", "Straightjacket", "Thumbcuffs", "Vines / Roots", "Wooden Yoke", 
+    "Zip Ties"
+  ],
+  "EXTRA_EFFECT_OPTIONS": [
+    "Bokeh / Depth of Field", "Cinematic Lighting", "Cyberpunk Neon Glow", "Double Exposure", "Dramatic Shadows", 
+    "Dust Particles", "Film Grain", "Fire / Flames", "Fog / Mist", "Glitch Effect", "God Rays", "Golden Hour", 
+    "Lens Flare", "Magic Sparkles", "Motion Blur", "Rain", "Retro / Vintage Filter", "Rim Lighting", "Snow", "Vignette"
+  ],
+  "TRANSPARENCY_OPTIONS": ["as-is", "10%", "20%", "30%", "40%", "50%", "60%", "70%", "80%", "90%"]
+}

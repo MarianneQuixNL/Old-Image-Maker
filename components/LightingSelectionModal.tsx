@@ -1,0 +1,130 @@
+
+import React, { useState } from 'react';
+import { X, Sun, ChevronRight, Circle, Folder, FolderOpen } from 'lucide-react';
+import { LIGHTING_CATEGORIES } from '../constants/lightingOptions';
+
+interface LightingSelectionModalProps {
+    isOpen: boolean;
+    onClose: () => void;
+    onSelectLighting: (description: string) => void;
+}
+
+export const LightingSelectionModal: React.FC<LightingSelectionModalProps> = ({ isOpen, onClose, onSelectLighting }) => {
+    const [selectedCategory, setSelectedCategory] = useState<string[]>([]);
+    const [expandedCategories, setExpandedCategories] = useState<Record<string, boolean>>({});
+
+    if (!isOpen) return null;
+
+    const toggleExpand = (pathStr: string) => {
+        setExpandedCategories(prev => {
+            const isExpanding = !prev[pathStr];
+            if (!isExpanding) return { ...prev, [pathStr]: false };
+
+            const parentPath = pathStr.includes('::') ? pathStr.substring(0, pathStr.lastIndexOf('::')) : '';
+            const nextState = { ...prev };
+            Object.keys(nextState).forEach(key => {
+                if (nextState[key]) {
+                    const keyParent = key.includes('::') ? key.substring(0, key.lastIndexOf('::')) : '';
+                    if (keyParent === parentPath && key !== pathStr) {
+                        nextState[key] = false;
+                    }
+                }
+            });
+            nextState[pathStr] = true;
+            return nextState;
+        });
+    };
+
+    const handleSelectCategory = (path: string[]) => {
+        setSelectedCategory(path);
+    };
+
+    const renderTree = (nodes: any, path: string[] = []) => {
+        const isLeaf = Array.isArray(nodes);
+        
+        return (
+            <div className="pl-4 border-l border-gray-700 ml-2">
+                {Object.entries(nodes).map(([key, value]) => {
+                    const newPath = [...path, key];
+                    const newPathStr = newPath.join('::');
+                    const isNodeLeaf = Array.isArray(value);
+                    const isSelected = selectedCategory.join('::') === newPathStr;
+                    const isExpanded = expandedCategories[newPathStr];
+
+                    return (
+                        <div key={key}>
+                            <div 
+                                className={`flex items-center gap-2 px-3 py-2 rounded-lg cursor-pointer text-sm mb-1 transition-colors ${isSelected ? 'bg-amber-900/40 text-amber-300 font-bold' : 'hover:bg-gray-800 text-gray-300'}`}
+                                onClick={() => {
+                                    if (isNodeLeaf) handleSelectCategory(newPath);
+                                    else toggleExpand(newPathStr);
+                                }}
+                            >
+                                {isNodeLeaf ? <Circle className="w-2 h-2 text-amber-400 fill-current" /> : (isExpanded ? <FolderOpen className="w-4 h-4 text-amber-500" /> : <Folder className="w-4 h-4 text-gray-500" />)}
+                                <span>{key}</span>
+                                {!isNodeLeaf && <ChevronRight className={`w-3 h-3 ml-auto transition-transform ${isExpanded ? 'rotate-90' : ''}`} />}
+                            </div>
+                            {!isNodeLeaf && isExpanded && renderTree(value, newPath)}
+                        </div>
+                    );
+                })}
+            </div>
+        );
+    };
+
+    const getOptions = () => {
+        if (selectedCategory.length === 0) return null;
+        let current: any = LIGHTING_CATEGORIES;
+        for (const key of selectedCategory) {
+            current = current[key];
+        }
+        return Array.isArray(current) ? current : null;
+    };
+
+    const options = getOptions();
+
+    return (
+        <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black bg-opacity-70 backdrop-blur-sm animate-in fade-in">
+            <div className="bg-gray-950 rounded-xl shadow-2xl w-[95vw] h-[95vh] flex flex-col overflow-hidden relative border border-gray-800">
+                <div className="flex items-center justify-between p-6 border-b border-gray-800 bg-gray-900">
+                    <h2 className="text-2xl font-bold flex items-center gap-3 text-gray-100">
+                        <Sun className="w-6 h-6 text-amber-500"/> Lighting & Shadows
+                    </h2>
+                    <button onClick={onClose} className="p-2 hover:bg-gray-800 rounded-full transition-colors">
+                        <X className="w-6 h-6 text-gray-500"/>
+                    </button>
+                </div>
+
+                <div className="flex flex-1 overflow-hidden">
+                    <div className="w-1/3 border-r border-gray-800 overflow-y-auto p-4 bg-gray-900">
+                        <div className="space-y-1">
+                            {renderTree(LIGHTING_CATEGORIES)}
+                        </div>
+                    </div>
+
+                    <div className="flex-1 overflow-y-auto p-8 bg-gray-950 pb-24">
+                        {options ? (
+                            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                                {(options as string[]).map((option: string) => (
+                                    <button
+                                        key={option}
+                                        onClick={() => { onSelectLighting(option); onClose(); }}
+                                        className="p-5 rounded-xl border border-gray-800 hover:border-amber-500 hover:bg-amber-900/20 hover:shadow-md transition-all text-left group bg-gray-900"
+                                    >
+                                        <span className="font-bold text-gray-300 group-hover:text-amber-300 block mb-1">{option.split('(')[0]}</span>
+                                        {option.includes('(') && <span className="text-[10px] text-gray-500 group-hover:text-gray-400 leading-tight block">{option.match(/\(([^)]+)\)/)?.[1]}</span>}
+                                    </button>
+                                ))}
+                            </div>
+                        ) : (
+                            <div className="flex flex-col items-center justify-center h-full text-gray-600">
+                                <Sun className="w-16 h-16 mb-4 opacity-10" />
+                                <p>Select a lighting category to adjust scene illumination</p>
+                            </div>
+                        )}
+                    </div>
+                </div>
+            </div>
+        </div>
+    );
+};

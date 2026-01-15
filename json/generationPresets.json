@@ -1,0 +1,160 @@
+{
+  "CLASS_HIERARCHY": {
+    "Warrior": {
+      "Knight": ["Paladin", "Dark Knight", "Cavalier", "Templar"],
+      "Barbarian": ["Berserker", "Tribal Warrior", "Storm Herald"],
+      "Fighter": ["Gladiator", "Mercenary", "Soldier", "Samurai", "Viking"]
+    },
+    "Magic User": {
+      "Wizard": ["Archmage", "Necromancer", "Illusionist", "Pyromancer", "Cryomancer"],
+      "Sorcerer": ["Draconic Bloodline", "Wild Magic", "Shadow Sorcerer"],
+      "Warlock": ["Fiend Pact", "Fey Pact", "Hexblade"]
+    },
+    "Rogue": {
+      "Assassin": ["Shadowblade", "Ninja", "Poisoner"],
+      "Thief": ["Burglar", "Pickpocket", "Treasure Hunter"],
+      "Ranger": ["Beast Master", "Sniper", "Bounty Hunter", "Gloom Stalker"]
+    },
+    "Support": {
+      "Cleric": ["Life Domain", "War Domain", "Healer", "Priest"],
+      "Druid": ["Shapeshifter", "Elementalist", "Circle of Spores"],
+      "Bard": ["Minstrel", "Skald", "Lore Keeper"]
+    },
+    "Modern/Sci-Fi": {
+      "Combat": ["Space Marine", "Cyber-Ninja", "Gunslinger"],
+      "Tech": ["Hacker", "Engineer", "Pilot", "Scientist"],
+      "Civilian": ["Doctor", "Detective", "Student", "Artist"]
+    }
+  },
+  "SPECIES_HIERARCHY": {
+    "Common Species": {
+      "Human": ["Standard (Calishite, Damaran, etc.)", "Variant (Feat)"],
+      "Dwarf": ["Hill Dwarf (+Wis)", "Mountain Dwarf (+Str)", "Duergar (Gray Dwarf)"],
+      "Elf": {
+        "High Elf": ["Sun Elf (Gold)", "Moon Elf (Silver)"],
+        "Wood Elf": ["Standard Wood Elf", "Wild Elf (Grugach)"],
+        "Dark Elf": ["Drow (Lolth-Sworn)", "Drow (Seldarine)"]
+      },
+      "Halfling": ["Lightfoot", "Stout", "Ghostwise"]
+    },
+    "Uncommon Species": {
+      "Dragonborn": {
+        "Chromatic": ["Black (Acid)", "Blue (Lightning)", "Green (Poison)", "Red (Fire)", "White (Cold)"],
+        "Metallic": ["Brass (Fire)", "Bronze (Lightning)", "Copper (Acid)", "Gold (Fire)", "Silver (Cold)"],
+        "Gem": ["Amethyst (Force)", "Crystal (Radiant)", "Emerald (Psychic)", "Sapphire (Thunder)", "Topaz (Necrotic)"]
+      },
+      "Gnome": ["Forest Gnome", "Rock Gnome", "Deep Gnome (Svirfneblin)"],
+      "Tiefling": {
+        "Infernal": ["Asmodeus", "Baalzebul", "Dispater", "Fierna", "Glasya", "Levistus", "Mammon", "Mephistopheles", "Zariel"],
+        "Abyssal": ["Standard Abyssal"],
+        "Variant": ["Feral", "Winged"]
+      },
+      "Half-Elf": ["Standard", "Wood Elf Descent", "Moon Elf Descent", "Drow Descent", "Aquatic Descent"],
+      "Half-Orc": ["Standard", "Mark of Finding"]
+    },
+    "Exotic & Monstrous": {
+      "Plane-Touched": {
+        "Aasimar": ["Protector", "Scourge", "Fallen"],
+        "Genasi": ["Air", "Earth", "Fire", "Water"],
+        "Gith": ["Githyanki", "Githzerai"],
+        "Eladrin": ["Spring", "Summer", "Autumn", "Winter"]
+      },
+      "Beast-Folk": {
+        "Tabaxi": ["Cat-folk"],
+        "Leonin": ["Lion-folk"],
+        "Loxodon": ["Elephant-folk"],
+        "Minotaur": ["Bull-folk"],
+        "Centaur": ["Horse-folk"],
+        "Satyr": ["Goat-folk"],
+        "Aarakocra": ["Bird-folk (Eagle/Parrot)"],
+        "Kenku": ["Raven-folk"],
+        "Tortle": ["Turtle-folk"],
+        "Lizardfolk": ["Reptilian"],
+        "Harengon": ["Rabbit-folk"]
+      },
+      "Monstrous": {
+        "Goblinoid": ["Goblin", "Hobgoblin", "Bugbear"],
+        "Kobold": ["Standard", "Urd (Winged)"],
+        "Orc": ["Standard Orc"],
+        "Yuan-Ti": ["Pureblood", "Malison"],
+        "Changeling": ["Shapechanger"],
+        "Shifter": ["Beasthide", "Longtooth", "Swiftstride", "Wildhunt"]
+      },
+      "Constructs": {
+        "Warforged": ["Standard", "Envoy", "Juggernaut", "Skirmisher"],
+        "Autognome": ["Mechanical Gnome"]
+      }
+    },
+    "Multiverse & Setting Specific": {
+      "Ravnica": ["Vedalken", "Simic Hybrid", "Loxodon"],
+      "Eberron": ["Kalashtar", "Warforged", "Changeling", "Shifter"],
+      "Theros": ["Satyr", "Leonin", "Centaur", "Triton"],
+      "Spelljammer": ["Astral Elf", "Autognome", "Giff (Hippo-folk)", "Hadozee", "Plasmoid", "Thri-Kreen"]
+    }
+  },
+  "LOCATION_HIERARCHY": {
+    "Indoors": {
+      "Social & Public": {
+        "Tavern": ["Busy Bar Counter", "Warm Fireplace Hearth", "Brawling Hall", "Dark Corner Table"],
+        "Library": ["Ancient Scroll Room", "Forbidden Section", "Wizard's Study"],
+        "Market": ["Indoor Bazaar", "Magic Shop", "Blacksmith Forge"]
+      },
+      "Royal & Noble": {
+        "Castle": ["Throne Room", "Grand Ballroom", "Council Chamber", "Royal Bedchamber"],
+        "Mansion": ["Victorian Parlor", "Dining Hall", "Art Gallery"]
+      },
+      "Dungeon & Dangerous": {
+        "Crypt": ["Sarcophagus Room", "Bone Hall", "Catacombs"],
+        "Cave": ["Crystal Cavern", "Underground Lake", "Spider Nest", "Dragon's Lair"],
+        "Prison": ["Dungeon Cell", "Torture Chamber"]
+      }
+    },
+    "Outdoors": {
+      "Nature": {
+        "Forest": ["Ancient Grove", "Dense Thicket", "Elven Treehouse Village", "Misty Swamp"],
+        "Mountain": ["Snowy Peak", "Cliff Edge", "Volcano Rim", "Mountain Pass"],
+        "Water": ["Tropical Beach", "Waterfall", "Raging River", "Calm Lake"]
+      },
+      "Urban": {
+        "City": ["Bustling Market Square", "Dark Alleyway", "Rooftops at Night", "City Gates"],
+        "Village": ["Farm Fields", "Town Square", "Thatched Cottages"],
+        "Ruins": ["Overgrown Temple", "Destroyed City", "Ancient Monoliths"]
+      }
+    }
+  },
+  "ATMOSPHERE_HIERARCHY": {
+    "Time of Day": {
+      "Day": ["Dawn (Sunrise)", "Noon (Harsh Sun)", "Golden Hour (Soft Light)", "Sunset (Orange/Purple)"],
+      "Night": ["Twilight (Blue Hour)", "Midnight (Full Moon)", "Pitch Black (Torchlight only)"]
+    },
+    "Weather": {
+      "Clear": ["Sunny & Bright", "Cloudless Blue Sky", "Starry Night"],
+      "Cloudy": ["Overcast (Soft Light)", "Gloomy & Grey", "Storm Clouds Gathering"],
+      "Precipitation": ["Light Rain", "Heavy Thunderstorm", "Snowfall", "Blizzard"],
+      "Atmospheric": ["Foggy", "Misty Morning", "Sandstorm", "Smog/Haze"]
+    }
+  },
+  "INTERACTION_HIERARCHY": {
+    "Action & Movement": {
+      "Travel": ["Walking casually", "Marching in rank", "Hiking steep terrain", "Running/Sprinting", "Sneaking/Stealth"],
+      "Riding": ["Riding Horses", "Driving Vehicle", "Riding Monsters", "Flying on Mounts"],
+      "Exploration": ["Searching area", "Tracking footprints", "Climbing a wall", "Pushing through vegetation"]
+    },
+    "Combat & Conflict": {
+      "Engagement": {
+        "Melee": ["Clashing swords", "Shield wall defense", "Brawling", "Back-to-back defense", "Charging into battle"],
+        "Ranged": ["Firing bows", "Casting offensive magic", "Throwing weapons", "Taking cover"]
+      },
+      "Aftermath": ["Standing over defeated foes", "Tending to wounds", "Looting bodies", "Capturing prisoners", "Retreating"]
+    },
+    "Rest & Social": {
+      "Campfire": ["Sitting around fire", "Cooking food", "Sleeping/Resting", "Cleaning gear", "Keeping watch"],
+      "Tavern/Inn": ["Drinking & Toasting", "Playing cards/dice", "Eating a feast", "Brawling (Non-lethal)", "Ordering from bar"],
+      "Communication": ["Planning/Strategizing", "Arguing/Debating", "Trading/Bartering", "Whispering secrets", "Laughing/Celebrating"]
+    },
+    "Specialized Activities": {
+      "Magic": ["Ritual casting", "Summoning entity", "Examining magical artifact", "Meditating"],
+      "Crafting/Work": ["Blacksmithing", "Alchemy brewing", "Reading ancient scrolls", "Picking a lock"]
+    }
+  }
+}

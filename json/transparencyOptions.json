@@ -1,0 +1,31 @@
+{
+  "Sheer Fabrics": {
+    "Soft": ["Chiffon", "Organza", "Silk Georgette", "Tulle", "Voile"],
+    "Structured": ["Organdy", "Stiff Netting", "Crinoline", "Gauze"]
+  },
+  "Synthetic & Shiny": {
+    "Plastic": ["Clear PVC", "Tinted Vinyl", "Transparent Latex", "Raincoat Material", "Plastic Wrap"],
+    "Tech": ["Holographic Mesh", "Cyber-Grid", "Optical Fiber Weave", "Energy Field"]
+  },
+  "Woven & Knitted": {
+    "Lace": ["Chantilly Lace", "Guipure Lace", "Floral Lace", "Spiderweb Lace", "Crochet Lace"],
+    "Knits": ["Loose Crochet", "Open Weave Knit", "Distressed Wool", "String Vest", "Laddered Knit"]
+  },
+  "Netting & Mesh": {
+    "Fishnet": ["Micro Fishnet", "Standard Fishnet", "Wide Diamond Fishnet", "Industrial Netting"],
+    "Sport": ["Athletic Mesh", "Jersey Mesh", "Perforated Fabric", "Hexagon Mesh"]
+  },
+  "Damage & Distress": {
+    "Tears": ["Strategic Rips", "Battle Damaged", "Claw Marks", "Worn & Threadbare", "Shredded"],
+    "Holes": ["Burn Holes", "Moth Eaten", "Bullet Holes (Style)", "Acid Wash Holes", "Random Punctures"],
+    "Aging": ["Rotting Fabric", "Frayed Edges", "Disintegrating", "Weathered"]
+  },
+  "Patterned Cutouts": {
+    "Geometric": ["Laser Cut Patterns", "Circle Cutouts", "Slatted/Venetian Blind", "Grid Cutouts"],
+    "Artistic": ["Heart Cutouts", "Star Cutouts", "Lattice Work", "Intricate Scrollwork"]
+  },
+  "Elemental": {
+    "Water": ["Liquid Water Dress", "Dripping Wet Fabric", "Ice/Crystal"],
+    "Energy": ["Ghostly/Spectral", "Fading from Existence", "Shadow Weave"]
+  }
+}

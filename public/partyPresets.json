@@ -1,0 +1,73 @@
+{
+  "Settings & Atmosphere": {
+    "High Fantasy (D&D/Pathfinder)": {
+      "Tavern Start": "A bustling medieval tavern, warm hearth light, adventurers gathering around a wooden table with maps and ale.",
+      "Dungeon Delve": "Dark stone corridor lit by torchlight, ancient ruins, cobwebs, tense atmosphere.",
+      "Forest Encampment": "A clearing in an ancient magical forest, campfire glowing, tents pitched, keeping watch.",
+      "Dragon's Lair": "A cavern filled with gold coins and treasures, looming shadows of a dragon, epic confrontation."
+    },
+    "Epic Fantasy (LotR Style)": {
+      "The Fellowship": "Walking single file along a mountain ridge, snowy peaks, sweeping vistas, epic journey.",
+      "Elven City": "Ethereal architecture, waterfalls, glowing lights, elegant robes, peaceful sanctuary.",
+      "Dark Lord's Realm": "Volcanic wasteland, dark towers, oppressive clouds, armies marching in distance."
+    },
+    "Sword & Sorcery (Conan)": {
+      "Barbarian Wasteland": "Arid desert landscape, muscular warriors in fur loincloths, ancient snake temples.",
+      "Jeweled Throne": "Opulent palace, decadent rulers, exotic dancers, hidden daggers, oil lamps."
+    },
+    "Jungle Adventure (Tarzan)": {
+      "Deep Jungle": "Dense foliage, vines, massive trees, shafts of sunlight, primal nature.",
+      "Lost City": "Overgrown stone ruins of a forgotten civilization, monkeys, treasure hunters."
+    },
+    "Gothic Horror (Ravenloft)": {
+      "Misty Moors": "Fog-covered graveyard, twisted dead trees, full moon, gothic castle silhouette.",
+      "Haunted Manor": "Decaying victorian interior, ghosts, velvet drapes, candlelight."
+    },
+    "Cyberpunk (Shadowrun)": {
+      "Neon Street": "Rain-slicked streets, neon signs, cybernetic implants, street samurai, deckers.",
+      "Corporate Lobby": "Sterile white high-tech lobby, security drones, glass and steel."
+    }
+  },
+  "Party Size: Solo (1)": {
+    "Classes": {
+      "Paladin": "A shining knight in plate armor wielding a glowing warhammer, holy aura.",
+      "Rogue": "A hooded figure in leather armor, dual daggers, hiding in shadows.",
+      "Wizard": "Robed scholar reading a spellbook, arcane energy crackling around hands.",
+      "Barbarian": "Fierce warrior with a greataxe, battle scars, rage in eyes.",
+      "Druid": "Nature guardian with wooden staff, surrounded by small animals, leaves in hair."
+    }
+  },
+  "Party Size: Duo (2)": {
+    "Classic Pairings": {
+      "Fighter & Cleric": "A heavy armored warrior protecting a robed healer, back to back in battle.",
+      "Rogue & Wizard": "A stealthy thief unlocking a chest while a wizard watches with a glowing staff.",
+      "Ranger & Druid": "Two guardians of the wild tracking footprints in a dense forest.",
+      "Bard & Paladin": "A shiny knight stoically enduring the performance of a colorful minstrel."
+    }
+  },
+  "Party Size: Trio (3)": {
+    "The Trinity": {
+      "Tank, Healer, DPS": "A Fighter holding a shield, a Cleric casting a blessing, and a Rogue leaping to strike.",
+      "Magical Trio": "A Wizard, a Sorcerer, and a Warlock comparing arcane energies.",
+      "Wilderness Team": "A Ranger, a Druid, and a Barbarian resting by a campfire."
+    }
+  },
+  "Party Size: Quad (4)": {
+    "Balanced Party": {
+      "Classic 4": "Fighter, Cleric, Rogue, Wizard. The quintessential adventuring party standing ready.",
+      "Holy Squad": "Paladin, Cleric, Monk, Divine Soul Sorcerer. Radiating holy light.",
+      "Stealth Team": "Rogue, Ranger, Shadow Monk, Illusionist. Moving silently through the night."
+    }
+  },
+  "Party Size: Quintet (5)": {
+    "Tactical Unit": {
+      "Front & Back": "Two heavy warriors in front, a healer in the middle, two ranged spellcasters in the back.",
+      "Five Dragons": "Five Dragonborn adventurers of different colors (Red, Blue, Green, Black, White)."
+    }
+  },
+  "Party Size: Sextet (6)": {
+    "Full Raid": {
+      "Epic Party": "A large diverse group: Paladin, Barbarian, Cleric, Druid, Rogue, Wizard. Ready for a boss fight."
+    }
+  }
+}

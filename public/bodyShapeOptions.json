@@ -1,0 +1,98 @@
+{
+  "Feminine Bust & Chest": {
+    "Petite & Athletic": {
+      "Flat": ["Flat Chest Profile", "Petite Bust", "Androgynous Chest", "A-Cup Visual"],
+      "Small": ["Small Bust", "Athletic Chest", "Modest Curves", "B-Cup Visual"]
+    },
+    "Average & Natural": {
+      "Medium": ["Average Bust", "Medium Chest", "Proportional Curves", "C-Cup Visual"],
+      "Full": ["Full Bust", "Natural Fullness", "Shapely Chest", "D-Cup Visual"]
+    },
+    "Voluptuous & Large": {
+      "Large": ["Large Bust", "Heavy Chest", "Voluptuous Top", "DD-Cup Visual"],
+      "Very Large": ["Very Large Bust", "Ample Bosom", "Generous Curves", "E-Cup Visual"]
+    },
+    "Extreme & Enhanced": {
+      "Enhanced": ["Surgically Enhanced Look", "Implant Aesthetic", "Round & High"],
+      "Fantasy": ["Hyper-Proportioned Bust", "Anime Proportions", "Gigantic Bust", "Fantasy Figure"]
+    }
+  },
+  "Deficiency & Emaciation": {
+    "Severe Underweight": {
+      "Medical": ["Cachexic (Wasting Syndrome)", "Anorexic Appearance", "Skeletal Structure Visible"],
+      "Starvation": ["Famine Victim Look", "Hollow Cheeks & Eyes", "Protruding Ribcage"]
+    },
+    "Naturally Thin": {
+      "Ectomorph": ["Rail Thin", "Flat Chest/Hips", "Narrow Shoulders"],
+      "Petite": ["Small Frame", "Bird-like Bone Structure"]
+    }
+  },
+  "Athletic & Performance": {
+    "Endurance": {
+      "Runner": ["Wiry Muscle", "Low Body Fat", "Lean Legs"],
+      "Swimmer": ["Broad Shoulders", "V-Taper", "Long Torso"]
+    },
+    "Power": {
+      "Gymnast": ["Compact Muscle", "Defined Core", "Powerful Thighs"],
+      "Crossfit": ["Blocky Core", "Functional Mass", "Thick Neck"],
+      "Powerlifter": ["Thick Torso", "Power Belly", "Massive Legs"]
+    }
+  },
+  "Muscular Hypertrophy": {
+    "Aesthetic": {
+      "Fitness Model": ["Shredded (5% Body Fat)", "Beach Body", "Defined Abs"],
+      "Classic Physique": ["Golden Era V-Taper", "Vacuum Waist", "Balanced Proportions"]
+    },
+    "Extreme Bodybuilding": {
+      "Mass Monster": ["GH Gut", "Vascularity Maps", "Striated Glutes", "Trapzaurus"],
+      "Super-Heavyweight": ["Off-Season Bulk (Muscle+Fat)", "Hyper-Massive Quads"]
+    }
+  },
+  "Curvaceous & Voluptuous": {
+    "Hourglass Figures": {
+      "Natural": ["Balanced Bust & Hips", "Defined Waist"],
+      "Enhanced": ["Implant Aesthetic", "Corset-Trained Waist", "Instagram Model Proportions"]
+    },
+    "Pear Shaped": {
+      "Bottom Heavy": ["Wide Hips", "Thick Thighs", "Glute Dominant", "Narrow Shoulders"]
+    }
+  },
+  "Average & Soft": {
+    "Skinny Fat": ["Thin Arms/Legs", "Soft Midsection"],
+    "Dad/Mom Bod": ["Healthy Weight", "Soft Edges", "Comfortable Build"],
+    "Stocky": ["Broad & Thick", "Natural Strength", "Endomorph"]
+  },
+  "Overweight Categories": {
+    "Chubby": {
+      "Softness": ["Plump Cheeks", "Soft Belly", "Love Handles"],
+      "Distribution": ["All-Over Softness", "Midsection Focus"]
+    },
+    "Plus Size": {
+      "Fashion Model": ["Curvy Plus", "Smooth Silhouette", "Thick"],
+      "Heavy Set": ["Significantly Overweight", "Double Chin", "Thick Rolls"]
+    }
+  },
+  "Obesity Spectrum": {
+    "Class I (Moderate)": {
+      "Apple Shape": ["Large Belly", "Visceral Fat"],
+      "General": ["Round Physique", "Heavy Breathing Look"]
+    },
+    "Class II (Severe)": {
+      "Composition": ["Deep Skin Folds", "Significant Mobility Impact", "Massive Limbs"]
+    },
+    "Class III (Morbid)": {
+      "Extreme": ["Immobile Mass", "Buried Features", "Flowing Flesh"],
+      "Super-Obese": ["Bed-Bound Proportions", "Extreme Lymphedema Look"]
+    }
+  },
+  "Fantasy & Non-Standard": {
+    "Cartoon": {
+      "Cartoon Hero": ["Barrel Chest", "Tiny Legs"],
+      "Cartoon Villain": ["Spindly", "Hunchbacked"]
+    },
+    "Creature-Like": {
+      "Bloated": ["Gas/Water Retention", "Swollen"],
+      "Withered": ["Mummy-like", "Desiccated"]
+    }
+  }
+}

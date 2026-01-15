@@ -1,0 +1,42 @@
+{
+  "Style": {
+    "Straight": ["Pin Straight", "Sleek", "Layered Straight", "Blowout", "Bob (Straight)"],
+    "Wavy": ["Body Wave", "Deep Wave", "Natural Wave", "Tousled", "Beach Waves", "Shaggy"],
+    "Curly": ["Loose Curls", "Tight Curls", "Ringlets", "Spiral Curls", "Botticelli Curls"],
+    "Coily/Textured": ["Afro", "Coily", "Kinky", "Twist Out", "Bantu Knots", "Textured Bob"],
+    "Braided": ["Box Braids", "Cornrows", "French Braid", "Fishtail Braid", "Micro Braids", "Dreadlocks", "Crown Braid", "Viking Braids"],
+    "Updo/Tied": ["Messy Bun", "High Ponytail", "Chignon", "Top Knot", "Twin Tails (Pigtails)", "Space Buns", "Half-Up Half-Down"],
+    "Short Cuts": ["Pixie Cut", "Bowl Cut", "Buzz Cut", "Undercut", "Mohawk", "Faux Hawk", "Pompadour"],
+    "Bangs/Fringe": ["Curtain Bangs", "Blunt Bangs", "Side-Swept Bangs", "Wispy Bangs", "Micro Bangs"]
+  },
+  "Color": {
+    "Natural": {
+      "Black": ["Jet Black", "Soft Black", "Blue-Black", "Raven Black"],
+      "Brown": ["Dark Chocolate", "Chestnut", "Golden Brown", "Ash Brown", "Light Brown", "Mahogany"],
+      "Blonde": ["Platinum Blonde", "Golden Blonde", "Ash Blonde", "Honey Blonde", "Strawberry Blonde", "Dirty Blonde", "Bleach Blonde"],
+      "Red": ["Ginger", "Copper", "Auburn", "Ruby Red", "Fire Engine Red", "Dark Cherry"],
+      "Grey/White": ["Silver", "Charcoal Grey", "Salt and Pepper", "Pure White", "Pearl White", "Steel Grey"]
+    },
+    "Unnatural": {
+      "Pastel": ["Pastel Pink", "Lilac", "Mint Green", "Baby Blue", "Peach", "Lavender", "Rose Gold"],
+      "Neon": ["Neon Green", "Electric Blue", "Hot Pink", "Bright Orange", "Cyber Yellow", "Neon Purple"],
+      "Dark/Gothic": ["Deep Purple", "Midnight Blue", "Forest Green", "Burgundy", "Blood Red"]
+    },
+    "Rainbow/Multi": {
+      "Mixed": ["Rainbow", "Prismatic", "Holographic", "Unicorn", "Mermaid"],
+      "Techniques": ["Ombre (Dark to Light)", "Dip-Dyed", "Split Dye (Half/Half)", "Highlights", "Balayage", "Money Piece", "Root Shadow"]
+    }
+  },
+  "Length": {
+    "Very Short": ["Bald / Shaved", "Stubble", "Buzz Cut", "Ear Length"],
+    "Short": ["Chin Length", "Jaw Length", "Neck Length", "Pixie Length"],
+    "Medium": ["Shoulder Length", "Collarbone Length", "Armpit Length", "Lob (Long Bob)"],
+    "Long": ["Mid-Back Length", "Bra Strap Length", "Waist Length"],
+    "Very Long": ["Hip Length", "Tailbone Length", "Classic Length (Thigh)"],
+    "Extreme": ["Knee Length", "Ankle Length", "Floor Length", "Rapunzel Length"]
+  },
+  "Movement": {
+    "Direction": ["Wind Blowing Left", "Wind Blowing Right", "Wind Blowing Back", "Wind Blowing Up", "Wind Blowing Face (Messy)"],
+    "Intensity": ["Gentle Breeze", "Strong Gust", "Stormy/Violent", "Static / No Movement", "Floating (Underwater/Zero-G)", "Anti-Gravity"]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "Contrast & Exposure": {
+    "High Contrast": ["Dramatic", "Punchy", "Vivid", "Deep Blacks"],
+    "Low Contrast": ["Soft", "Faded", "Matte", "Hazy", "Ethereal"],
+    "Exposure": ["Bright & Airy", "Dark & Moody", "Balanced HDR", "Overexposed", "Underexposed"]
+  },
+  "Color & Tone": {
+    "Temperature": ["Warm / Golden", "Cool / Blue", "Neutral / Balanced"],
+    "Vibrance": ["Saturated", "Desaturated", "Black & White", "Sepia", "Pastel"],
+    "Grading": ["Cinematic Teal/Orange", "Vintage Film", "Cross Process", "Lomo"]
+  },
+  "Detail & Texture": {
+    "Sharpness": ["Sharpen Details", "Enhance Texture", "Crisp Edges", "High Definition"],
+    "Softness": ["Soft Focus", "Glamour Glow", "Dreamy Blur", "Smooth Skin"],
+    "Clean": ["Denoise", "Remove Grain", "Clean Digital Look"]
+  }
+}

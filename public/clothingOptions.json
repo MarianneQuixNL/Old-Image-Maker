@@ -1,0 +1,171 @@
+{
+  "CLOTHING_BY_SETTING": {
+    "Casual": ["T-Shirt & Jeans", "Hoodie", "Summer Dress", "Casual Shirt", "Sweater"],
+    "Formal": ["Suit", "Tuxedo", "Evening Gown", "Cocktail Dress"],
+    "Professional": ["Doctor's Coat", "Police Uniform", "Military Uniform", "Chef's Whites", "Business Suit"],
+    "Fantasy": ["Plate Armor", "Leather Armor", "Wizard Robes", "Elven Tunic", "Cloak"],
+    "Sci-Fi": ["Spacesuit", "Cybernetic Armor", "Jumpsuit", "Techwear"],
+    "Historical": ["Toga", "Kimonos", "Victorian Dress", "Frock Coat", "Cowboy Gear"],
+    "Swim/Sport": ["Swimsuit", "Bikini", "Gym Wear", "Yoga Outfit", "Sports Jersey"]
+  },
+  "BARE_COVERAGE_OPTIONS": [
+    "Bubbles", "Chains", "Clouds", "Coins", "Dirt / Mud", "Dust Cloud", "Feathers", "Fire / Flames", 
+    "Flowers", "Fog / Mist", "Fur", "Hands", "Ice / Frost", "Insects", "Jewelry", "Leaves", 
+    "Light Beams", "Liquid Metal", "Long Hair", "Oil", "Paint", "Ribbons", "Sand", "Scales", 
+    "Shadows", "Silk Sheets", "Smoke", "Snow", "Steam", "Tattoos", "Vines", "Water", "Whipped Cream"
+  ],
+  "ARTISTIC_COVERAGE_LIST": [
+    "Vines & Leaves", "Flower Petals", "Sea Foam", "Mud & Clay", "Tree Bark", "Moss", 
+    "Feathers", "Water Droplets", "Snow & Ice", "Fruit Slices", "Palm Leaves", "Butterfly Swarm",
+    "Smoke & Fog", "Shadows & Darkness", "Light Beams", "God Rays", "Clouds", 
+    "Fire & Flames", "Sparks", "Bioluminescence", "Geometric Shapes", "Digital Glitch", 
+    "Bubbles", "Steam",
+    "Gold Paint", "Silver Paint", "Body Paint (Tribal)", "Shibari Rope", "Caution Tape", 
+    "Gift Ribbon", "Liquid Metal", "Oil Slick", "Wet White Shirt", "Silk Sheets", 
+    "Chains", "Bandages", "Coins", "Dust"
+  ],
+  "GENDERED_CLOTHING_OPTIONS": {
+    "Female": {
+      "Casual & Everyday": {
+        "Tops": ["Crop Top", "Tank Top", "Tube Top", "Off-Shoulder Blouse", "Oversized Hoodie", "Vintage Tee", "Knit Cardigan"],
+        "Bottoms": ["Pleated Mini Skirt", "Denim Shorts", "Leggings", "Skinny Jeans", "Maxi Skirt", "Yoga Pants"],
+        "Full Outfits": ["Floral Sundress", "Summer Romper", "Slip Dress", "Boho Maxi Dress", "Bodycon Dress", "Jumpsuit"]
+      },
+      "Formal & Professional": {
+        "Suits & Uniforms": ["Womens Business Suit", "Pencil Skirt & Blazer", "Nurse Uniform", "Flight Attendant Uniform"],
+        "Dresses & Gowns": ["Evening Gown", "Little Black Dress", "Mermaid Cut Gown", "Ballgown", "Cocktail Dress", "Wedding Dress"]
+      },
+      "Lingerie & Intimate": {
+        "Basics": ["Cotton Underwear Set", "Sports Bra & Briefs", "Boy Shorts", "Silk Pajamas"],
+        "Lace & Sexy": ["Black Lace Teddy", "Red Lace Corset", "Sheer Bodysuit", "Silk Chemise", "Garter Belt & Stockings", "Fishnet Bodysuit"]
+      },
+      "Swim & Sport": {
+        "Swimwear": ["Bikini", "Micro Bikini", "One-Piece Swimsuit", "Monokini", "High-Waist Bikini"],
+        "Activewear": ["Yoga Set", "Tennis Skirt Outfit", "Gymnastics Leotard", "Sports Bra & Leggings"]
+      },
+      "Fantasy & Historical": {
+        "Armor": ["Shieldmaiden Armor", "Elven Scale Mail", "Leather Rogue Armor", "Valkyrie Plate"],
+        "Robes": ["Sorceress Gown", "High Priestess Vestments", "Witch's Dress", "Gypsy Gear"],
+        "Historical": ["Victorian Ballgown", "Renaissance Dress", "Geisha Kimono", "Flapper Dress", "Egyptian Kalasiris"]
+      },
+      "Tribal & Indigenous": {
+        "African Traditional": ["Zulu Warrior Gear", "Maasai Shuka", "Dashiki Tunic", "Kente Cloth Wrap", "Beaded Collar", "Animal Hide Loincloth", "Reed Dance Outfit"],
+        "Native American": ["Buckskin Tunic", "Feathered Headdress", "Beaded Moccasins", "Turquoise Jewelry", "Woven Blanket", "Ghost Dance Shirt", "Leather Leggings"],
+        "Historic European": ["Celtic Woad Paint", "Roman Gladiator Gear", "Greek Chiton", "Viking Fur & Leather", "Pictish Tattoos", "Druidic Robes", "Spartan Cloak"],
+        "Fantasy Primal": ["Barbarian Fur Loincloth", "Bone Armor", "Leather Harness", "Jungle Leaf Outfit", "Dinosaur Scale Armor", "Sabertooth Pelt", "Stone Age Furs"]
+      },
+      "Sci-Fi & Costumes": {
+        "Futuristic": [
+          "NASA Spacesuit", "Cybernetic Armor", "Neon Techwear", "Latex Sci-Fi Bodysuit", 
+          "Holographic Clothing", "Post-Apocalyptic Rags", "Mech Pilot Suit", "Transparent Raincoat", 
+          "Silver Jumpsuit", "Alien Diplomat Robes", "Starfleet Style Uniform", "Dune Stillsuit", 
+          "Cyberpunk Trenchcoat", "Android Skin", "Nano-Fiber Suit"
+        ],
+        "Costume & Cosplay": [
+          "Superhero Suit", "Vampire Costume", "Steampunk Gear", "Clown Costume", 
+          "Zombie Rags", "Skeleton Suit", "Ninja Gear", "Pirate Costume",
+          "Catwoman Suit", "French Maid Outfit", "Schoolgirl Uniform", "Playboy Bunny Suit", "Fairy Costume", "Mermaid Tail"
+        ]
+      },
+      "Artistic Strategic": {
+        "Nature Elements": ["Vines & Leaves", "Flower Petals", "Sea Foam", "Mud & Clay", "Tree Bark", "Moss", "Feathers", "Water Droplets", "Snow & Ice", "Fruit Slices", "Palm Leaves", "Butterfly Swarm"],
+        "Abstract Elements": ["Smoke & Fog", "Shadows & Darkness", "Light Beams", "God Rays", "Clouds", "Fire & Flames", "Sparks", "Bioluminescence", "Geometric Shapes", "Digital Glitch", "Bubbles", "Steam"],
+        "Material Arts": ["Gold Paint", "Silver Paint", "Body Paint (Tribal)", "Shibari Rope", "Caution Tape", "Gift Ribbon", "Liquid Metal", "Oil Slick", "Wet White Shirt", "Silk Sheets", "Chains", "Bandages", "Coins", "Dust"]
+      }
+    },
+    "Male": {
+      "Casual & Everyday": {
+        "Tops": ["Plain White T-Shirt", "Flannel Shirt", "Polo Shirt", "Henley Shirt", "Denim Jacket", "Bomber Jacket"],
+        "Bottoms": ["Blue Jeans", "Cargo Pants", "Chinos", "Board Shorts", "Joggers", "Corduroy Pants"],
+        "Full Outfits": ["Denim Overalls", "Tracksuit", "Utility Jumpsuit", "Dungarees"]
+      },
+      "Formal & Professional": {
+        "Suits & Uniforms": ["Black Tuxedo", "Navy Blue Suit", "Pinstripe Suit", "Morning Coat", "Tweed Jacket & Vest"],
+        "Workwear": ["Doctor's Coat", "Police Uniform", "Military Dress Uniform", "Firefighter Gear", "Construction Gear"]
+      },
+      "Underwear & Intimate": {
+        "Basics": ["Boxer Briefs", "Cotton Boxers", "White Briefs", "Thermal Long Johns"],
+        "Sleepwear": ["Silk Pajama Set", "Robed", "Lounge Pants"]
+      },
+      "Swim & Sport": {
+        "Swimwear": ["Board Shorts", "Swim Trunks", "Speedo Briefs", "Wetsuit"],
+        "Activewear": ["Basketball Jersey", "Gym Shorts & Tank", "Running Gear", "MMA Gear", "Soccer Kit", "Football Gear"]
+      },
+      "Fantasy & Historical": {
+        "Armor": ["Full Plate Knight", "Chainmail Hauberk", "Barbarian Harness", "Samurai Armor", "Gladiator Gear"],
+        "Robes": ["Wizard Robes", "Monk Robes", "Necromancer Shroud", "Cultist Robes"],
+        "Historical": ["Roman Toga", "Japanese Kimono (Men's)", "Renaissance Doublet", "Frock Coat", "Cowboy Gear", "Musketeer Tabard"]
+      },
+      "Tribal & Indigenous": {
+        "African Traditional": ["Zulu Warrior Gear", "Maasai Shuka", "Dashiki Tunic", "Kente Cloth Wrap", "Beaded Collar", "Animal Hide Loincloth", "Reed Dance Outfit"],
+        "Native American": ["Buckskin Tunic", "Feathered Headdress", "Beaded Moccasins", "Turquoise Jewelry", "Woven Blanket", "Ghost Dance Shirt", "Leather Leggings"],
+        "Historic European": ["Celtic Woad Paint", "Roman Gladiator Gear", "Greek Chiton", "Viking Fur & Leather", "Pictish Tattoos", "Druidic Robes", "Spartan Cloak"],
+        "Fantasy Primal": ["Barbarian Fur Loincloth", "Bone Armor", "Leather Harness", "Jungle Leaf Outfit", "Dinosaur Scale Armor", "Sabertooth Pelt", "Stone Age Furs"]
+      },
+      "Sci-Fi & Costumes": {
+        "Futuristic": [
+          "NASA Spacesuit", "Cybernetic Armor", "Neon Techwear", "Latex Sci-Fi Bodysuit", 
+          "Holographic Clothing", "Post-Apocalyptic Rags", "Mech Pilot Suit", "Transparent Raincoat", 
+          "Silver Jumpsuit", "Alien Diplomat Robes", "Starfleet Style Uniform", "Dune Stillsuit", 
+          "Cyberpunk Trenchcoat", "Android Skin", "Nano-Fiber Suit"
+        ],
+        "Costume & Cosplay": [
+          "Superhero Suit", "Vampire Costume", "Steampunk Gear", "Clown Costume", 
+          "Zombie Rags", "Skeleton Suit", "Ninja Gear", "Pirate Costume"
+        ]
+      },
+      "Artistic Strategic": {
+        "Nature Elements": ["Vines & Leaves", "Flower Petals", "Sea Foam", "Mud & Clay", "Tree Bark", "Moss", "Feathers", "Water Droplets", "Snow & Ice", "Fruit Slices", "Palm Leaves", "Butterfly Swarm"],
+        "Abstract Elements": ["Smoke & Fog", "Shadows & Darkness", "Light Beams", "God Rays", "Clouds", "Fire & Flames", "Sparks", "Bioluminescence", "Geometric Shapes", "Digital Glitch", "Bubbles", "Steam"],
+        "Material Arts": ["Gold Paint", "Silver Paint", "Body Paint (Tribal)", "Shibari Rope", "Caution Tape", "Gift Ribbon", "Liquid Metal", "Oil Slick", "Wet White Shirt", "Silk Sheets", "Chains", "Bandages", "Coins", "Dust"]
+      }
+    },
+    "Androgynous": {
+      "Casual & Everyday": {
+        "Tops": ["Oversized Hoodie", "Vintage Graphic Tee", "Flannel Shirt", "Turtleneck", "Denim Jacket", "Leather Jacket"],
+        "Bottoms": ["Ripped Jeans", "Cargo Pants", "Biker Shorts", "Sweatpants", "Combat Trousers"],
+        "Full Outfits": ["Boiler Suit", "Dungarees", "Tracksuit", "Poncho", "Oversized Sweater & Leggings"]
+      },
+      "Formal & Professional": {
+        "Suits": ["Slim Fit Suit", "Velvet Blazer", "Waistcoat & Trousers", "Tuxedo", "Trench Coat"],
+        "Uniforms": ["Chef Whites", "Lab Coat", "Flight Suit", "Tactical Gear"]
+      },
+      "Underwear & Lounge": {
+        "Basics": ["Boy Shorts", "Briefs", "Tank Top & Shorts", "Thermal Set"],
+        "Lounge": ["Silk Robe", "Onesie", "Hooded Robe"]
+      },
+      "Swim & Sport": {
+        "Swimwear": ["Rash Guard", "Board Shorts", "Swim Trunks", "Wetsuit", "Competition Suit"],
+        "Activewear": ["Track Suit", "Cycling Gear", "Gym Shorts", "Windbreaker"]
+      },
+      "Fantasy & Historical": {
+        "Armor": ["Leather Ranger Armor", "Chainmail", "Cloak & Hood", "Adventurer Gear"],
+        "Robes": ["Druid Robes", "Mage Robes", "Thief's Leathers", "Mystic Wraps"],
+        "Historical": ["Tunic & Trousers", "Victorian Coat", "Kilt/Tartan", "Pirate Gear", "Steampunk Inventor"]
+      },
+      "Tribal & Indigenous": {
+        "African Traditional": ["Zulu Warrior Gear", "Maasai Shuka", "Dashiki Tunic", "Kente Cloth Wrap", "Beaded Collar", "Animal Hide Loincloth", "Reed Dance Outfit"],
+        "Native American": ["Buckskin Tunic", "Feathered Headdress", "Beaded Moccasins", "Turquoise Jewelry", "Woven Blanket", "Ghost Dance Shirt", "Leather Leggings"],
+        "Historic European": ["Celtic Woad Paint", "Roman Gladiator Gear", "Greek Chiton", "Viking Fur & Leather", "Pictish Tattoos", "Druidic Robes", "Spartan Cloak"],
+        "Fantasy Primal": ["Barbarian Fur Loincloth", "Bone Armor", "Leather Harness", "Jungle Leaf Outfit", "Dinosaur Scale Armor", "Sabertooth Pelt", "Stone Age Furs"]
+      },
+      "Sci-Fi & Costumes": {
+        "Futuristic": [
+          "NASA Spacesuit", "Cybernetic Armor", "Neon Techwear", "Latex Sci-Fi Bodysuit", 
+          "Holographic Clothing", "Post-Apocalyptic Rags", "Mech Pilot Suit", "Transparent Raincoat", 
+          "Silver Jumpsuit", "Alien Diplomat Robes", "Starfleet Style Uniform", "Dune Stillsuit", 
+          "Cyberpunk Trenchcoat", "Android Skin", "Nano-Fiber Suit"
+        ],
+        "Costume & Cosplay": [
+          "Superhero Suit", "Vampire Costume", "Steampunk Gear", "Clown Costume", 
+          "Zombie Rags", "Skeleton Suit", "Ninja Gear", "Pirate Costume"
+        ]
+      },
+      "Artistic Strategic": {
+        "Nature Elements": ["Vines & Leaves", "Flower Petals", "Sea Foam", "Mud & Clay", "Tree Bark", "Moss", "Feathers", "Water Droplets", "Snow & Ice", "Fruit Slices", "Palm Leaves", "Butterfly Swarm"],
+        "Abstract Elements": ["Smoke & Fog", "Shadows & Darkness", "Light Beams", "God Rays", "Clouds", "Fire & Flames", "Sparks", "Bioluminescence", "Geometric Shapes", "Digital Glitch", "Bubbles", "Steam"],
+        "Material Arts": ["Gold Paint", "Silver Paint", "Body Paint (Tribal)", "Shibari Rope", "Caution Tape", "Gift Ribbon", "Liquid Metal", "Oil Slick", "Wet White Shirt", "Silk Sheets", "Chains", "Bandages", "Coins", "Dust"]
+      }
+    }
+  }
+}

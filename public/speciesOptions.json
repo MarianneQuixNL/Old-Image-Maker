@@ -1,0 +1,32 @@
+{
+  "Classic Fantasy": {
+    "Humanoid": ["High Elf", "Wood Elf", "Drow (Dark Elf)", "Dwarf", "Halfling", "Gnome", "Human", "Orc", "Half-Orc"],
+    "Planetouched": ["Tiefling (Demon-kin)", "Aasimar (Angel-kin)", "Genasi (Fire)", "Genasi (Water)", "Genasi (Air)", "Genasi (Earth)"],
+    "Giant-kin": ["Goliath", "Firbolg", "Ogre (Humanoid)"]
+  },
+  "Beast-Kin (Anthropomorphic)": {
+    "Feline": ["Tabaxi (Cat-folk)", "Leonin (Lion-folk)", "Tiger-folk", "Cheetah-folk"],
+    "Canine": ["Gnoll (Hyena-folk)", "Werewolf (Hybrid)", "Wolf-folk", "Fox-folk (Kitsune)"],
+    "Reptilian": ["Dragonborn", "Lizardfolk", "Argonian-style", "Turtle-folk (Tortle)"],
+    "Avian": ["Aarakocra (Eagle)", "Kenku (Raven)", "Owl-folk", "Harpy (Winged Arms)"],
+    "Other": ["Minotaur (Bull)", "Loxodon (Elephant)", "Satyr (Goat Legs)", "Rabbit-folk", "Bear-folk"]
+  },
+  "Hybrid & Tauric": {
+    "Centaur": ["Classic Centaur (Horse Body)", "Deer Centaur", "Lion Centaur (Wemic)"],
+    "Aquatic": ["Merfolk (Fish Tail)", "Siren", "Shark-kin", "Cecaelia (Octopus Lower)"],
+    "Serpentine": ["Naga (Snake Tail)", "Lamia", "Yuan-Ti Abomination"]
+  },
+  "Undead & Cursed": {
+    "Vampiric": ["Vampire Lord", "Vampire Spawn", "Dhampir"],
+    "Rotting": ["Zombie", "Ghoul", "Lich"],
+    "Ethereal": ["Ghost", "Specter", "Banshee"]
+  },
+  "Constructs & Artificial": {
+    "Mechanical": ["Warforged", "Android", "Cyborg", "Clockwork Automaton"],
+    "Magical": ["Stone Golem", "Iron Golem", "Mannequin"]
+  },
+  "Sci-Fi & Alien": {
+    "Near-Human": ["Grey Alien", "Vulcan-style", "Blue-skinned Alien", "Green-skinned Alien", "Twi'lek-style", "Zabrak-style"],
+    "Exotic": ["Insectoid (Thri-kreen)", "Reptilian Alien", "Energy Being"]
+  }
+}

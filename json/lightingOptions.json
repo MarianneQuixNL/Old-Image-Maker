@@ -1,0 +1,24 @@
+{
+  "Natural": {
+    "Sunlight": ["Golden Hour (Warm/Soft)", "Noon (Harsh/Direct)", "Overcast (Diffused/Soft)", "Sunrise (Rosy/Low)", "Sunset (Orange/Low)", "Dusk (Blue/Purple)"],
+    "Atmospheric": ["Foggy/Misty (Scattered)", "Stormy (Dark/Dramatic)", "Dappled (Through Trees)", "God Rays (Volumetric)", "Afterglow (Soft)", "Northern Lights (Aurora)"],
+    "Night/Dark": ["Moonlight (Cool/Blue)", "Starlight (Faint)", "Bioluminescent (Glow)", "Pitch Black (Flashlight only)", "Full Moon (Bright Silver)"]
+  },
+  "Artificial": {
+    "Indoor": ["Candlelight (Flickering/Warm)", "Firelight (Dynamic/Warm)", "Lamp Light (Warm Tungsten)", "Fluorescent (Cool/Greenish)", "Neon (Cyberpunk)", "Television Glow"],
+    "Studio": ["Rembrandt (Triangle Shadow)", "Butterfly (Glamour)", "Split (High Contrast)", "Rim Light (Backlight)", "Softbox (Even)", "Hard Flash (Paparazzi)", "Ring Light (Beauty)", "Color Gel (RGB)"],
+    "Street": ["Streetlights (Sodium Vapor)", "Car Headlights (Glare)", "City Glow (Ambient)", "Traffic Light (Red/Green)"]
+  },
+  "Artistic & Stylized": {
+    "Color Grading": ["Teal and Orange (Cinematic)", "Noir (Black & White High Contrast)", "Sepia (Vintage)", "Vaporwave (Pink/Cyan)", "Matrix Green"],
+    "Abstract": ["Silhouette against Light", "Double Exposure", "Prism Refraction", "Light Painting (Long Exposure)", "Glow in the Dark"]
+  },
+  "Shadows & Fixes": {
+    "Correction": ["Fix/Normalize Shadows", "Remove Harsh Shadows", "Fill Light (Brighten Shadows)", "Remove Glare", "Balanced Exposure"],
+    "Style": ["High Contrast (Chiaroscuro)", "Silhouette", "Long Shadows (Dramatic)", "Soft Shadows (Dreamy)", "Deep Shadows (Horror)"]
+  },
+  "Brightness/Mood": {
+    "Levels": ["Bright & Airy (High Key)", "Dark & Moody (Low Key)", "Exposure Boost (+1EV)", "Dimmed (-1EV)", "Flash Photography"],
+    "Temperature": ["Warm Tone (Nostalgic)", "Cool Tone (Clinical)", "Neutral Balance"]
+  }
+}

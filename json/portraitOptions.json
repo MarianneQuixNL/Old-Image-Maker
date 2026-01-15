@@ -1,0 +1,54 @@
+{
+  "FRAMING_OPTIONS": [
+    { "label": "Neck up", "id": "Neck up" },
+    { "label": "Chest up", "id": "Chest up" },
+    { "label": "Abdomen up", "id": "Abdomen up" }
+  ],
+  "PORTRAIT_EXPRESSIONS": {
+    "Positive Emotions": {
+      "Happiness": {
+        "Smile": ["Subtle Smile", "Warm Smile", "Beaming Smile", "Grin", "Laughing"],
+        "Joy": ["Ecstatic", "Delighted", "Peaceful", "Radiant"],
+        "Playful": ["Wink", "Tongue Out", "Cheeky Grin", "Playful Smirk"]
+      },
+      "Affection": {
+        "Romantic": ["Loving Gaze", "Adoring", "Flirty", "Seductive"],
+        "Kindness": ["Compassionate", "Gentle", "Motherly/Fatherly"]
+      },
+      "Confidence": {
+        "Assertive": ["Proud", "Confident Smirk", "Heroic", "Determine"],
+        "Relaxed": ["Chill", "Carefree", "Zen"]
+      }
+    },
+    "Negative Emotions": {
+      "Sadness": {
+        "Grief": ["Crying", "Teary-Eyed", "Weeping", "Devastated"],
+        "Melancholy": ["Pensive Sadness", "Gloomy", "Lonely", "Heartbroken"]
+      },
+      "Anger": {
+        "Aggression": ["Furious", "Screaming", "Snarling", "Rage"],
+        "Displeasure": ["Frowning", "Scowling", "Annoyed", "Irritated", "Disgusted"]
+      },
+      "Fear & Anxiety": {
+        "Scared": ["Terrified", "Screaming in Fear", "Wide-Eyed Shock", "Trembling"],
+        "Worry": ["Anxious", "Nervous", "Concerned", "Stressed"]
+      }
+    },
+    "Neutral & Complex": {
+      "Serious": {
+        "Focus": ["Intense Gaze", "Concentrating", "Observant", "Stoic"],
+        "Authority": ["Commanding", "Stern", "Judge-like"]
+      },
+      "Surprise": {
+        "Shock": ["Jaw Drop", "Gasping", "Disbelief"],
+        "Mild": ["Raised Eyebrow", "Curious", "Intrigued"]
+      },
+      "Mysterious": {
+        "Vibe": ["Enigmatic", "Distrant", "Dreamy", "Calculating"]
+      },
+      "Tired/Sick": {
+        "Physical": ["Exhausted", "Yawning", "Sleepy", "Sickly"]
+      }
+    }
+  }
+}

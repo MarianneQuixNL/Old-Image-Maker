@@ -1,0 +1,38 @@
+{
+  "Lingerie & Intimate": {
+    "Bras": ["Lace Bra", "Sports Bra", "Silk Bralette", "Push-up Bra", "Strapless Bra"],
+    "Panties": ["Lace Briefs", "Cotton Briefs", "Boy Shorts", "Silk French Knickers"],
+    "Sets": ["Matching Lace Set", "Corset", "Garter Belt", "Silk Robe", "Sheer Babydoll", "Bodysuit"],
+    "Hosiery": ["Sheer Stockings", "Fishnet Tights", "Thigh High Socks", "Garter Straps"]
+  },
+  "Casual Wear": {
+    "Tops": ["T-Shirt (Crumpled)", "Tank Top", "Crop Top", "Oversized Hoodie", "Flannel Shirt"],
+    "Bottoms": ["Denim Jeans", "Denim Shorts", "Yoga Pants", "Sweatpants", "Mini Skirt"],
+    "Dresses": ["Summer Sundress", "T-Shirt Dress", "Slip Dress"]
+  },
+  "Work & Formal": {
+    "Office": ["Pencil Skirt", "Button-up Blouse", "Blazer", "Slacks", "Tie (Loosened)"],
+    "Uniforms": ["Nurse Scrubs", "Maid Apron", "Police Uniform Shirt", "Flight Attendant Scarf"],
+    "Evening": ["Evening Gown (Puddled)", "Cocktail Dress", "Silk Shawl"]
+  },
+  "Footwear & Accessories": {
+    "Shoes": ["High Heels (Pair)", "High Heel (Single)", "Sneakers", "Ankle Boots", "Sandals"],
+    "Socks": ["White Ankle Socks", "Fluffy Socks", "Knee High Socks", "Single Sock"],
+    "Jewelry": ["Pearl Necklace", "Gold Chain", "Wristwatch", "Earrings", "Bangle Bracelets"],
+    "Props": ["Handbag", "Glasses", "Belt", "Hair Tie"]
+  },
+  "Beach & Sport": {
+    "Swim": ["Bikini Top", "Bikini Bottom", "One-Piece Swimsuit", "Sarong"],
+    "Sport": ["Gym Shorts", "Gym Leggings", "Sweatband", "Running Shoes"]
+  },
+  "Personal Objects": {
+    "Bags": ["Handbag", "Backpack", "Clutch", "Tote Bag", "Suitcase"],
+    "Tech": ["Smartphone", "Laptop", "Tablet", "Headphones", "Camera"],
+    "Beauty": ["Lipstick", "Compact Mirror", "Hairbrush", "Perfume Bottle", "Makeup Kit"]
+  },
+  "Tools & Gear": {
+    "Weapons": ["Sword", "Pistol", "Dagger", "Bow", "Shield"],
+    "Tools": ["Wrench", "Hammer", "Screwdriver", "Flashlight", "Scanner"],
+    "Sports": ["Tennis Racket", "Basketball", "Yoga Mat", "Dumbbells", "Water Bottle"]
+  }
+}

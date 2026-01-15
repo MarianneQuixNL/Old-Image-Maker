@@ -1,0 +1,82 @@
+{
+  "Basics & Static": {
+    "Standing": {
+      "Neutral": ["A-Pose", "T-Pose", "Arms at Sides", "Attention", "Waiting"],
+      "Casual": ["Hands in Pockets", "Leaning Against Wall", "Weight on One Leg", "Crossed Arms", "Looking Over Shoulder", "Adjusting Tie/Hair"],
+      "Fashion": ["Hand on Hip", "Walking Away", "Over the Shoulder Glance", "Jacket Slung Over Shoulder", "High Fashion Strut"]
+    },
+    "Sitting": {
+      "Chair/Seat": ["Standard Sitting", "Legs Crossed", "Slouching", "Perched on Edge", "Manspreading", "Ankle on Knee"],
+      "Floor/Ground": ["Lotus Position (Meditation)", "Seiza (Kneeling)", "Cross-Legged", "Hugging Knees", "Side Sit", "Splits"],
+      "Ledge/High": ["Dangling Legs", "Sitting on Railing", "Perched on Rooftop"]
+    },
+    "Lying/Reclining": {
+      "Back": ["Starfish", "Hands Behind Head", "Sleeping", "Floating (Water)"],
+      "Stomach": ["Reading", "Propped on Elbows", "Sunbathing"],
+      "Side": ["Fetal Position", "Lounging (Roman Style)", "Recovery Position"]
+    },
+    "Crouching/Kneeling": {
+      "Low": ["Deep Squat (Slav Squat)", "One Knee Down (Proposing)", "Tactical Crouch", "Checking Ground", "Superhero Landing"],
+      "Prayer": ["Kneeling Prayer", "Prostrate", "Begging"]
+    }
+  },
+  "Action & Dynamic": {
+    "Movement": {
+      "Run/Jog": ["Sprinting", "Jogging", "Marathon Stride", "Chasing", "Fleeing"],
+      "Jump/Airborne": ["Leaping Gap", "Falling Backwards", "Diving", "Cannonball", "Parkour Vault", "Floating (Zero-G)"],
+      "Walk": ["Power Walk", "Stroll", "Sneaking/Tiptoe", "Marching"]
+    },
+    "Combat (Melee)": {
+      "Sword": ["High Guard", "Lunge Thrust", "Overhead Strike", "Sheathing Blade", "Parrying"],
+      "Unarmed": ["Boxing Stance", "High Kick", "Roundhouse Kick", "Karate Chop", "Grappling", "Punching"],
+      "Heavy": ["Swinging Greataxe", "Shield Bash", "Hammer Slam"]
+    },
+    "Combat (Ranged)": {
+      "Firearms": ["Pistol Aim (Two Hands)", "Firing from Hip", "Sniper Prone", "Dual Wielding", "Reloading"],
+      "Archery": ["Drawing Bow", "Loosing Arrow", "Nocking Arrow", "Sky Shot"]
+    },
+    "Magic/Power": {
+      "Casting": ["Fireball Throw", "Summoning Circle (Hands Down)", "Levitating Object", "Energy Blast (DBZ Style)", "Healing Hands"],
+      "Channeling": ["Power Up Scream", "Meditative Float", "Controlling Elements"]
+    }
+  },
+  "Sports & Athletics": {
+    "Ball Sports": {
+      "Basketball": ["Dribbling", "Jump Shot", "Slam Dunk", "Defensive Stance"],
+      "Soccer": ["Bicycle Kick", "Sliding Tackle", "Header", "Goalie Dive"],
+      "Baseball": ["Batting Stance", "Pitching Windup", "Sliding into Base"],
+      "Football": ["Quarterback Throw", "Heisman Pose", "Tackle"]
+    },
+    "Individual": {
+      "Gymnastics": ["Handstand", "Cartwheel", "Backflip", "Balance Beam Pose", "Ribbon Twirl"],
+      "Skating": ["Figure Skating Spin", "Skateboard Kickflip", "Grinding Rail"],
+      "Water": ["Swimming Freestyle", "Surfing Crouch", "Diving Board Pike"],
+      "Other": ["Golf Swing", "Tennis Serve", "Boxing Guard", "Weightlifting Clean & Jerk", "Yoga Tree Pose", "Yoga Downward Dog"]
+    }
+  },
+  "Emotions & Interactions": {
+    "Positive": {
+      "Joy": ["Jumping for Joy", "Fist Pump", "Victory V-Sign", "Clapping", "Laughing Head Back"],
+      "Love": ["Blowing Kiss", "Heart Hands", "Offering Flower", "Hug (Self)"]
+    },
+    "Negative": {
+      "Sadness": ["Face in Hands", "Wiping Tear", "Curled Up", "Head Hanging Low"],
+      "Fear": ["Cowering", "Backing Away", "Shielding Face", "Running in Terror"],
+      "Anger": ["Screaming at Sky", "Pointing Finger", "Clenched Fists", "Stomping"]
+    },
+    "Social/Work": {
+      "Professional": ["Handshake", "Presenting (Arm Out)", "Holding Clipboard", "Typing", "Thinking (Hand on Chin)"],
+      "Performance": ["Singing into Mic", "Playing Guitar", "Conducting Orchestra", "Taking a Bow", "Curtsy"]
+    }
+  },
+  "Artistic & Abstract": {
+    "Model/Pin-up": {
+      "Classic": ["Hand in Hair", "Arched Back", "Looking Over Sunglasses", "Swimsuit Pose"],
+      "Edgy": ["Crouched Forward", "Dynamic Perspective", "Hair Flip"]
+    },
+    "Fantasy": {
+      "Flight": ["Hovering", "Angel Wings Spread", "Superman Flight"],
+      "Transformation": ["Mid-morph", "Breaking Chains", "Howling at Moon"]
+    }
+  }
+}

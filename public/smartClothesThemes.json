@@ -1,0 +1,47 @@
+{
+  "AI Auto-Context": {
+    "Context Aware": ["As-Is (Minimal/Fitting)"]
+  },
+  "Modern World": {
+    "Casual": ["Streetwear", "Lounge", "Summer", "Winter", "Denim & Leather"],
+    "Formal": ["Business Suit", "Evening Gown", "Tuxedo", "Cocktail Dress", "Office Wear"],
+    "Subcultures": ["Goth", "Punk", "Hipster", "Preppy", "Bohemian", "Grunge"]
+  },
+  "Sci-Fi & Future": {
+    "Cyberpunk": ["Neon Street", "Corpo Suit", "Hacker Gear", "Mercenary Armor", "Techwear"],
+    "Space": ["Spacesuit", "Ship Crew Uniform", "Alien Diplomat Robes", "Zero-G Suit"],
+    "Dystopia": ["Wasteland Rags", "Resistance Fighter", "Enforcer Armor", "Scavenger Gear"]
+  },
+  "Fantasy Literature": {
+    "High Fantasy": ["Elven Robes", "Plate Armor", "Wizard Robes", "Ranger Leathers", "Noble Tunic"],
+    "Dark Fantasy": ["Vampire Hunter", "Necromancer Shroud", "Cursed Knight", "Witch Garb"],
+    "Mythical": ["Greek God/Goddess", "Viking Furs", "Celtic Druid", "Tribal Shaman"]
+  },
+  "Historic Periods": {
+    "Ancient": ["Roman Toga", "Egyptian Kalasiris", "Spartan Gear", "Hanfu"],
+    "Middle Ages": ["Peasant Tunic", "Noble Gown", "Knight Chainmail", "Monk Robes"],
+    "Victorian": ["Gentleman's Suit", "Victorian Dress", "Steampunk Gear", "Chimney Sweep"],
+    "20th Century": ["1920s Flapper", "1950s Rockabilly", "1970s Disco", "1980s Retro"]
+  },
+  "Professional & Uniforms": {
+    "Emergency": ["Police Uniform", "Firefighter Gear", "Paramedic Uniform"],
+    "Medical": ["Doctor's Coat", "Scrubs", "Nurse Uniform"],
+    "Service": ["Chef Whites", "Maid Outfit", "Butler Suit", "Construction Gear"],
+    "Sports": ["Soccer Kit", "Tennis Outfit", "Gym Gear", "Swimwear", "Martial Arts Gi"]
+  },
+  "Barely Dressed": {
+    "Lingerie": ["Lace Set", "Silk Chemise", "Corset & Stockings", "Sheer Babydoll", "Bodysuit"],
+    "Swimwear": ["Micro Bikini", "String Bikini", "Monokini", "Wet T-Shirt"],
+    "Primitive": ["Fur Loincloth", "Leather Straps", "Tribal Paint & Beads", "Leaf Coverage"],
+    "Artistic": ["Strategic Tape", "Gold Leaf", "Body Paint", "Pasties & Thong"]
+  },
+  "Sheets & Veils": {
+    "Fabric": ["White Bed Sheet", "Silk Sheets", "Bath Towel", "Velvet Drape", "Curtains"],
+    "Veils": ["Bridal Veil", "Dancer's Silks", "Transparent Plastic", "Wet Fabric Cling", "Mist & Fog"]
+  },
+  "Accessories & Fetish": {
+    "Jewelry": ["Crown Jewels", "Tribal Gold", "Diamond Dripping", "Pearl Strands", "Cybernetic Jewelry"],
+    "Restraints": ["Heavy Chains", "Shibari Rope", "Leather Cuffs", "Sci-Fi Energy Shackles", "Iron Manacles"],
+    "Fantasy": ["Magical Runes", "Glowing Tattoos", "Flower Garlands", "Ice Crystals"]
+  }
+}

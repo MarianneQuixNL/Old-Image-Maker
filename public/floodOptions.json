@@ -1,0 +1,32 @@
+
+{
+  "Liquids": {
+    "Water": ["Clear Blue Water", "Murky Swamp Water", "Ocean Saltwater", "Raging River Water", "Calm Lake Water", "Crystal Clear Spring Water"],
+    "Oils & Slime": ["Crude Oil (Black)", "Motor Oil", "Olive Oil", "Green Slime", "Radioactive Goo", "Alien Mucus", "Tar"],
+    "Beverages": ["Hot Coffee", "Red Wine", "Beer (Foamy)", "Milk", "Orange Juice", "Soda (Bubbling)"],
+    "Exotic": ["Liquid Gold", "Liquid Silver", "Molten Lava (Magma)", "Blood (Artistic)", "Honey", "Chocolate Sauce", "Liquid Mercury"]
+  },
+  "Granular & Particles": {
+    "Natural": ["White Sand", "Red Desert Sand", "Gravel", "Dirt / Soil", "Pebbles", "Snow (Powder)", "Ice Shards"],
+    "Food": ["Coffee Beans", "Rice Grains", "Popcorn", "Candy Corn", "Salt Crystals", "Sugar", "Spices (Powder)"],
+    "Synthetic": ["Plastic Beads", "Glitter", "Confetti", "Packing Peanuts", "Sawdust"]
+  },
+  "Rigid Objects": {
+    "Money & Wealth": ["Gold Coins", "Silver Bars", "Banknotes (Cash)", "Gemstones", "Diamonds", "Pearls"],
+    "Games": ["Playing Cards", "Dice (d6)", "RPG Dice (Polyhedral)", "Poker Chips", "Chess Pieces", "Marbles", "Lego Bricks"],
+    "Nature": ["Autumn Leaves", "Flower Petals (Rose)", "Acorns", "Pinecones", "Sea Shells", "Skulls (Bones)"],
+    "Hardware": ["Nuts & Bolts", "Rusty Nails", "Gears & Cogs", "Bullet Casings", "Broken Glass"]
+  },
+  "Organic & Growth": {
+    "Plants": ["Tall Grass", "Wheat Field", "Flowers (Field)", "Vines", "Moss", "Ivy", "Ferns"],
+    "Food Items": ["Apples", "Pumpkins", "Oranges", "Watermelons", "Eggs"]
+  },
+  "Waste & Debris": {
+    "Urban": ["Garbage / Trash", "Crumpled Paper", "Plastic Bottles", "Aluminum Cans", "Old Newspapers"],
+    "Rubble": ["Brick Debris", "Broken Concrete", "Wood Splinters", "Ash & Cinders"]
+  },
+  "Energy & Abstract": {
+    "Ethereal": ["Thick Fog", "Low Mist", "Glowing Smoke", "Magic Sparkles", "Stardust"],
+    "Surreal": ["Floating Bubbles", "Ball Pit Balls", "Balloons", "Clouds (Floor)", "Shadows"]
+  }
+}

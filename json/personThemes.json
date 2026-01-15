@@ -1,0 +1,28 @@
+{
+  "Archetypes": {
+    "Heroic": ["Paladin", "Superhero", "Space Marine", "Viking Warrior", "Samurai"],
+    "Villainous": ["Dark Lord", "Cyber-Criminal", "Evil Sorcerer", "Mafia Boss", "Mad Scientist"],
+    "Everyday": ["Student", "Office Worker", "Barista", "Tourist", "Gardener"]
+  },
+  "Fantasy Races": {
+    "Classic": ["Elf (High)", "Dwarf", "Orc", "Halfling", "Human (Fantasy)"],
+    "Exotic": ["Tiefling", "Dragonborn", "Fae/Fairy", "Merfolk", "Celestial"]
+  },
+  "Sci-Fi": {
+    "Humanoid": ["Cyborg", "Android", "Space Explorer", "Clone Trooper", "Bounty Hunter"],
+    "Alien": ["Grey Alien", "Insectoid", "Reptilian", "Energy Being"]
+  },
+  "Historical": {
+    "Ancient": ["Roman Senator", "Spartan Hoplite", "Egyptian Pharaoh", "Viking Raider"],
+    "Medieval": ["Knight", "Peasant", "King/Queen", "Jester", "Plague Doctor"],
+    "Recent": ["1920s Flapper", "1950s Greaser", "1970s Hippie", "Victorian Gentleman"]
+  },
+  "Professions": {
+    "Action": ["Soldier", "Police Officer", "Firefighter", "Astronaut", "Athlete"],
+    "Service": ["Doctor", "Chef", "Mechanic", "Teacher", "Pilot"]
+  },
+  "Stylized": {
+    "Artistic": ["Statue (Marble)", "Mannequin", "Sketch Figure", "Oil Painting Subject", "Cartoon Character"],
+    "Horror": ["Zombie", "Vampire", "Ghost", "Demon", "Cultist"]
+  }
+}

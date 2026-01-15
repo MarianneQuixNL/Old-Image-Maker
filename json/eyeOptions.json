@@ -1,0 +1,28 @@
+{
+  "Color": {
+    "Blue": ["Ice Blue", "Sky Blue", "Navy Blue", "Steel Blue", "Sapphire"],
+    "Green": ["Emerald Green", "Forest Green", "Olive Green", "Seafoam Green", "Jade"],
+    "Brown": ["Amber", "Honey", "Chestnut", "Dark Chocolate", "Hazel"],
+    "Grey": ["Silver", "Charcoal", "Slate", "Cloudy Grey"],
+    "Unnatural": ["Red/Crimson", "Violet/Purple", "Gold/Yellow", "Pink/Rose", "Orange/Fiery", "Black (Solid Sclera)", "White (Blind)"]
+  },
+  "Shape & Size": {
+    "Shape": ["Almond", "Round", "Narrow/Slit", "Downturned", "Upturned (Cat Eye)", "Monolid", "Hooded"],
+    "Size": ["Large/Doe Eyes", "Small/Beady", "Wide-Set", "Close-Set"]
+  },
+  "Pupil & Iris": {
+    "Pupil": ["Round (Human)", "Slit (Reptile/Cat)", "Horizontal (Goat/Toad)", "Star-Shaped", "Heart-Shaped"],
+    "Iris": ["Glowing", "Spiral Pattern", "Galaxy/Starry", "Metallic"]
+  },
+  "Eyewear": {
+    "Glasses": ["Reading Glasses (Thin Frame)", "Thick Rimmed (Hipster)", "Round (Harry Potter)", "Rimless", "Cat-Eye Frames"],
+    "Sunglasses": ["Aviators", "Wayfarers", "Oversized", "Mirrored Lens", "Red Tinted"],
+    "Tech": ["Monocle", "Cybernetic Eye (Left)", "Cybernetic Eye (Right)", "Digital Visor", "Scouter"],
+    "Medical/Injury": ["Eye Patch (Left)", "Eye Patch (Right)", "Bandaged Eyes", "Blindfold"]
+  },
+  "Status & Injury": {
+    "Missing": ["Missing Left Eye (Empty Socket)", "Missing Right Eye", "No Eyes (Smooth Skin)"],
+    "Injury": ["Black Eye (Bruised)", "Scar over Left Eye", "Scar over Right Eye", "Bloodshot"],
+    "Effect": ["Crying/Teary", "Eye Bags (Tired)", "Makeup (Heavy Eyeliner)", "Eyeshadow (Smokey)"]
+  }
+}

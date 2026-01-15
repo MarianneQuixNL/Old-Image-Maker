@@ -1,0 +1,102 @@
+{
+  "Historic Interiors & Time Periods": {
+    "Prehistoric": {
+      "Stone Age": ["Cave Dwelling with Fire", "Paleolithic Cave Art", "Mammoth Bone Hut", "Primitive Shelter"],
+      "Iron Age": ["Celtic Roundhouse", "Thatched Mud Hut", "Viking Longhouse Interior"]
+    },
+    "Ancient Civilizations": {
+      "Egypt": ["Pharaoh's Throne Room", "Inside Great Pyramid", "Temple of Karnak", "Egyptian Market", "Nile River Bank"],
+      "Rome/Greece": ["Roman Villa Atrium", "Greek Temple Interior", "Roman Bathhouse", "Senator's Study", "Spartan Barracks"]
+    },
+    "Medieval & Renaissance": {
+      "Castles": ["Great Hall Feast", "Stone Dungeon Cell", "Wizard's Tower Study", "Castle Bedroom", "Royal Armory"],
+      "Common": ["Medieval Tavern", "Blacksmith Forge", "Peasant Cottage", "Market Stalls", "Alchemist Lab"]
+    },
+    "18th-19th Century": {
+      "Victorian": ["Victorian Parlor", "Sherlock Holmes Study", "Gothic Mansion Hall", "Steam Train Carriage", "Opera Box"],
+      "Wild West": ["Saloon Bar", "Sheriff's Office", "Prairie Cabin", "Gold Mine Interior"]
+    },
+    "20th Century": {
+      "1920s": ["Art Deco Ballroom", "Speakeasy Bar", "Jazz Club", "Gatsby Mansion"],
+      "1950s": ["American Diner", "Retro Kitchen", "Drive-In Movie", "Tiki Bar"],
+      "1980s": ["Arcade", "Neon Mall", "80s Bedroom", "VHS Store"],
+      "1990s": ["Grunge Garage", "90s Sitcom Living Room", "Internet Cafe"]
+    }
+  },
+  "Sci-Fi & Future Interiors": {
+    "Starships": {
+      "Bridge": ["Star Trek Style Bridge", "Imperial Star Destroyer Bridge", "Alien Ship Cockpit", "Holographic Map Room"],
+      "Quarters": ["Captain's Quarters (Sci-Fi)", "Crew Bunks (Sleeper Pods)", "Zero-G Habitat"],
+      "Engineering": ["Warp Core Chamber", "Engine Room", "Hangar Bay with Mechs"]
+    },
+    "Cyberpunk": {
+      "City": ["Neon Capsule Hotel", "Hacker's Den (Monitors)", "Cyber-Clinic", "Underground Nightclub", "Rainy Noodle Bar"]
+    },
+    "Post-Apocalyptic": {
+      "Ruins": ["Overgrown Library", "Subway Station Shelter", "Fallout Bunker", "Rusted Warehouse Base"]
+    }
+  },
+  "Nature: Forests & Flora": {
+    "Temperate Forest": {
+      "Day": ["Sunlit Birch Grove", "Dense Pine Forest", "Mossy Ancient Woods", "Forest Clearing", "Hiking Trail", "Fern Valley"],
+      "Seasonal": ["Autumn Maple Woods (Orange)", "Winter Snowy Forest", "Spring Blossom Orchard", "Summer Glade"]
+    },
+    "Tropical & Jungle": {
+      "Dense": ["Amazon Rainforest Canopy", "Deep Jungle Floor", "Bamboo Forest", "Fern Grotto", "Banyan Tree Roots"],
+      "Wet": ["Mangrove Swamp", "Misty Jungle River", "Tropical Waterfall"]
+    },
+    "Magical": {
+      "Fantasy": ["Bioluminescent Mushroom Forest", "Enchanted Glade", "Wispy Spirit Woods", "Crystal Tree Grove", "Giant Flower Garden"]
+    },
+    "Floral": {
+      "Fields": ["Lavender Field", "Sunflower Field", "Tulip Garden", "Wildflower Meadow", "Rose Garden", "Cherry Blossom Park"]
+    }
+  },
+  "Nature: Water & Coast": {
+    "Beaches": {
+      "Tropical": ["White Sand Paradise", "Palm Tree Coast", "Sunset Beach", "Lagoon", "Tropical Island"],
+      "Rugged": ["Rocky Cliffside", "Black Sand Beach", "Stormy Coastline", "Pebble Beach", "Lighthouse Coast"]
+    },
+    "Inland Water": {
+      "Rivers": ["Mountain Stream", "Lazy River Bend", "Waterfall Pool", "Canyon River", "Forest Brook"],
+      "Lakes": ["Alpine Mirror Lake", "Foggy Dock", "Frozen Lake", "Lilypad Pond"]
+    },
+    "Underwater": {
+      "Natural": ["Coral Reef", "Deep Blue Ocean", "Sunbeams Underwater", "Seaweed Forest", "Jellyfish Swarm"],
+      "Ruins": ["Sunken City", "Shipwreck Interior", "Atlantis Ruins"]
+    }
+  },
+  "Nature: Mountains & Deserts": {
+    "Mountains": {
+      "Peaks": ["Snow-Capped Summit", "Rocky Ridge", "Volcanic Crater", "High Altitude Cloud layer", "Mountain Pass"],
+      "Valleys": ["Green Alpine Valley", "Misty Gorge", "Highland Moors"]
+    },
+    "Arid": {
+      "Sand": ["Sahara Dunes", "Desert Oasis", "Red Sand Desert", "Rolling Sand Hills"],
+      "Rock": ["Monument Valley", "Grand Canyon Edge", "Rocky Mesa", "Salt Flats", "Red Rock Arch"]
+    },
+    "Cold": {
+      "Arctic": ["Glacier Wall", "Ice Cave", "Tundra Plains", "Iceberg Field", "Frozen Wasteland"]
+    }
+  },
+  "Urban: Modern World": {
+    "Cityscapes": {
+      "Views": ["NYC Skyline", "Tokyo Neon Street", "London Rainy Street", "Paris Rooftops", "Futuristic Metropolis", "Cyberpunk Slums"],
+      "Details": ["Brick Wall Alley", "Subway Station", "Graffiti Wall", "City Park Bench", "Rooftop Garden"]
+    },
+    "Architecture": {
+      "Exterior": ["Glass Skyscraper Facade", "Modern Brutalist Concrete", "Suburban House Front", "Luxury Villa Exterior"],
+      "Infrastructure": ["Suspension Bridge", "Highway at Night", "Airport Runway", "Train Tracks"]
+    }
+  },
+  "Studio & Abstract": {
+    "Studio": {
+      "Solid": ["Pure White Infinity", "Pure Black Void", "Chroma Green Screen", "Neutral Grey Backdrop", "Pastel Pink Background"],
+      "Textured": ["Canvas Texture", "Crumpled Paper", "Concrete Wall", "Wooden Planks", "Brick Wall", "Marble Slab"]
+    },
+    "Abstract": {
+      "Pattern": ["Geometric Shapes", "Fluid Paint Swirl", "Digital Glitch", "Fractal Pattern", "Polygonal Mesh"],
+      "Vibe": ["Dreamy Clouds", "Vaporwave Grid", "Ethereal Mist", "Aurora Borealis", "Glitter Explosion"]
+    }
+  }
+}
